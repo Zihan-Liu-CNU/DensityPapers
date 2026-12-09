@@ -88,7 +88,7 @@
 | 定理 1 的上界 | `Frame.kernel_four`、`Frame.frame_bound`、`Frame.finite_bound`、`SecondOrder.sharp_upper` | 证明所用的 Bukh–Cox 型加权矩不等式，反解得到含 $-1+4/\ell$ 的上界 |
 | 引理 10 | `Design.signs`、`Design.blocks`、`Design.lemma_10` | 递归生成 Walsh 符号，验证模网格的交点、列正交、降维和补齐行。用显式向量实现 Gram 矩阵 |
 | 命题 11 | `Design.minimum`、`Design.proposition_11` | 最小直径取到。对每个趋于无穷且 $k/d\to0$ 的自然数序列，$d(\rho_d(d+k)-1)/\sqrt{k}\to1$ |
-| 第 6.4 节有限例子 | `Design.dimension_975` | 从网格和严格阈值得到 $K_{975}\ge1000$，其中幂比较由 `SecondOrder.example_975` 验证 |
+| 第 6.4 节有限例子 | `Design.dimension_975` | 从网格和严格阈值得到 $\overline K_{975}\ge1000$，其中幂比较由 `SecondOrder.example_975` 验证 |
 | 定理 1 的两个极限 | `SecondOrder.both_limits` | 固定斜率数 $t$，向下取模 $t!$ 余 1 的边长，再令 $t$ 增大。这一步无需素数间隔估计 |
 | 定理 1 合并版本 | `PaperV.theorem_1` | **需要 Gap12**。精细下界的依赖链见下文 |
 
@@ -102,12 +102,12 @@
 | 第 7 节凸体构造 | `PaperV.shortened`、`PaperV.convex_witness`、`PaperV.convex_bounds` | 在正交坐标中构造只有一条短边的点集，加入中心邻域并取闭凸包，保持直径为 1 |
 | 定理 3 的无条件渐近结论 | `PaperV.first_order`、`PaperV.convex_first_order`、`PaperV.uniform_expansion`、`PaperV.second_coefficient` | 两类一阶等价、带显式常数的 Taylor 控制及二阶系数 |
 | 定理 3 合并版本 | `PaperV.theorem_3` | **需要 Gap12** 才给出原文精细余项 |
-| 第 8 节的并列情形 | `PaperV.tie_threshold` | 当 $K_d<L_d$ 时，证明最小距离比恰等于弱阈值 |
+| 第 8 节的并列情形 | `PaperV.tie_threshold` | 当 $\overline K_d<\overline L_d$ 时，证明最小距离比恰等于弱阈值 |
 
 一个可以直接使用的无条件误差界是 `PaperV.uniform_expansion`。对所有充分大的 $d$，它给出
 
 $$
-\left|d^2E_d-d\ell-\frac{\ell^2}{2}-(L_d-d)\right|\le4.
+\left|d^2E_d-d\ell-\frac{\ell^2}{2}-(\overline L_d-d)\right|\le4.
 $$
 
 因此，任何更强的点数估计都能继续用于距离展开。
