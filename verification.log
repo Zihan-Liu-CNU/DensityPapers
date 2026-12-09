@@ -1,0 +1,2076 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+✔ [5814/5994] Built Density.Core (1.9s)
+✔ [5816/5994] Built Density.Bounds (2.3s)
+✔ [5818/5994] Built Density.Grid (2.5s)
+✔ [5819/5994] Built Density.DistanceMatrix (3.1s)
+✔ [5822/5994] Built Density.Balls (2.4s)
+✔ [5823/5994] Built Density.GridRows (1.7s)
+✔ [5824/5994] Built Density.Mirror (2.7s)
+✔ [5828/5994] Built Density.Geometry (3.5s)
+✔ [5829/5994] Built Density.Table (8.8s)
+✔ [5831/5994] Built Density.Moments (2.7s)
+✔ [5834/5994] Built Density.Sharp (2.9s)
+✔ [5836/5994] Built Density.Certificate (438ms)
+✔ [5838/5994] Built Density.GridGeometry (4.2s)
+✔ [5840/5994] Built Density.Polarize (2.2s)
+✔ [5842/5994] Built Density.Copies (1.8s)
+✔ [5844/5994] Built Density.SmallRadius (2.3s)
+✔ [5846/5994] Built Density.Volumes (2.2s)
+✔ [5848/5994] Built Density.Isodiametric (2.5s)
+✔ [5850/5994] Built Density.Extrema (1.8s)
+✔ [5852/5994] Built Density.Near (1.8s)
+✔ [5854/5994] Built Density.Equality (4.1s)
+✔ [5856/5994] Built Density.Results (1.6s)
+✔ [5858/5994] Built Density.Diameters (1.8s)
+✔ [5860/5994] Built Density.Witnesses (2.1s)
+✔ [5862/5994] Built Density.UnitShape (2.3s)
+✔ [5864/5994] Built Density.Simplex (2.7s)
+✔ [5866/5994] Built Density.Triangle (2.0s)
+✔ [5868/5994] Built Density.Classification (3.4s)
+✔ [5870/5994] Built Density.Asymptotics (2.4s)
+✔ [5872/5994] Built Density.PaperII (1.9s)
+✔ [5874/5994] Built Density.Planar (2.3s)
+✔ [5876/5994] Built Density.VolumeConsequences (1.9s)
+✔ [5878/5994] Built Density.Rigidity (3.0s)
+✔ [5880/5994] Built Density.PaperV (1.9s)
+✔ [5882/5994] Built Density.Intervals (2.3s)
+✔ [5884/5994] Built Density.Generic (1.8s)
+✔ [5886/5994] Built Density.Sectors (4.1s)
+✔ [5888/5994] Built Density.Realization (2.7s)
+✔ [5890/5994] Built Density.High (2.9s)
+✔ [5892/5994] Built Density.Excess (1.8s)
+✔ [5894/5994] Built Density.Raising (2.4s)
+✔ [5896/5994] Built Density.ThreeMoments (2.7s)
+✔ [5898/5994] Built Density.Block (3.0s)
+✔ [5900/5994] Built Density.CapThree (4.9s)
+✔ [5902/5994] Built Density.ExactPoly (2.4s)
+✔ [5904/5994] Built Density.Walsh (2.2s)
+✔ [5906/5994] Built Density.ThreeLP (4.2s)
+✔ [5908/5994] Built Density.IntegerPoly (2.1s)
+✔ [5910/5994] Built Density.Incidence (3.4s)
+✔ [5912/5994] Built Density.Three (3.0s)
+✔ [5914/5994] Built Density.WitnessData (4.8s)
+✔ [5916/5994] Built Density.FiniteCode (2.2s)
+✔ [5918/5994] Built Density.CertifiedTest (1.4s)
+✔ [5920/5994] Built Density.Checks (1.7s)
+✔ [5922/5994] Built Density.Radius (2.7s)
+✔ [5924/5994] Built Density.Bridge (2.6s)
+✔ [5926/5994] Built Density.Checked (34s)
+✔ [5928/5994] Built Density.PlanarTests (123s)
+✔ [5930/5994] Built Density.PlanarFinal (1.7s)
+✔ [5932/5994] Built Density.PaperI (1.6s)
+✔ [5934/5994] Built Density.PaperIII (1.6s)
+✔ [5936/5994] Built Density.PaperIV (1.8s)
+✔ [5938/5994] Built Density.Unique (1.6s)
+✔ [5940/5994] Built Density.AllDimensions (2.7s)
+✔ [5942/5994] Built Density.ConvexGrowth (3.0s)
+✔ [5944/5994] Built Density.Square (2.6s)
+✔ [5946/5994] Built Density.Packing (2.5s)
+✔ [5948/5994] Built Density.Bootstrap (4.1s)
+✔ [5950/5994] Built Density.LinearLimit (3.0s)
+✔ [5952/5994] Built Density.Quartic (2.9s)
+✔ [5954/5994] Built Density.Comparison (3.5s)
+✔ [5956/5994] Built Density.Frame (2.9s)
+✔ [5958/5994] Built Density.ConvexVolume (6.7s)
+✔ [5960/5994] Built Density.Projection (4.4s)
+✔ [5962/5994] Built Density.SharpLimit (2.0s)
+✔ [5964/5994] Built Density.Lower (4.2s)
+✔ [5966/5994] Built Density.PrismTests (13s)
+✔ [5968/5994] Built Density.Antiprism (2.3s)
+✔ [5970/5994] Built Density.CountLimits (6.6s)
+✔ [5972/5994] Built Density.PrismBody (2.7s)
+✔ [5974/5994] Built Density.Ratio (2.6s)
+✔ [5976/5994] Built Density.ShortEdge (3.0s)
+✔ [5978/5994] Built Density.PrismOptimal (2.8s)
+✔ [5980/5994] Built Density.RatioLimit (2.0s)
+✔ [5982/5994] Built Density.Expansion (9.4s)
+✔ [5984/5994] Built Density.PrimeInput (1.8s)
+✔ [5986/5994] Built Density.Consequences (1.9s)
+✔ [5988/5994] Built Density.Equivalences (1.7s)
+✔ [5990/5994] Built Density.MainResults (1.5s)
+✔ [5992/5994] Built Density (1.4s)
+Build completed successfully (5994 jobs).
+Density.align  #[propext, Classical.choice, Quot.sound]
+Density.ballVol  #[propext, Classical.choice, Quot.sound]
+Density.balls_volume_iff  #[propext, Classical.choice, Quot.sound]
+Density.benchmark  #[propext, Classical.choice, Quot.sound]
+Density.benchmark_tie  #[propext, Classical.choice, Quot.sound]
+Density.cap_formula  #[propext, Classical.choice, Quot.sound]
+Density.cap_three  #[propext, Classical.choice, Quot.sound]
+Density.closest_exists  #[propext, Classical.choice, Quot.sound]
+Density.compact_rotations  #[propext, Classical.choice, Quot.sound]
+Density.cross_lower  #[propext, Classical.choice, Quot.sound]
+Density.disk_a  #[propext, Classical.choice, Quot.sound]
+Density.disk_best  #[propext, Classical.choice, Quot.sound]
+Density.disk_n  #[propext, Classical.choice, Quot.sound]
+Density.disk_region  #[propext, Classical.choice, Quot.sound]
+Density.oct_lower  #[propext, Classical.choice, Quot.sound]
+Density.packing  #[propext, Classical.choice, Quot.sound]
+Density.sandwich  #[propext, Classical.choice, Quot.sound]
+Density.thick_vol  #[propext, Classical.choice, Quot.sound]
+Density.three_bounds  #[propext, Classical.choice, Quot.sound]
+Density.two_hits  #[propext, Classical.choice, Quot.sound]
+Density.unitVol_pos  #[propext, Classical.choice, Quot.sound]
+_private.Density.Geometry.0.Density.det_mirror  #[propext, Classical.choice, Quot.sound]
+Density.Ball.pos  #[propext, Classical.choice, Quot.sound]
+Density.Balls.exists_best  #[propext, Classical.choice, Quot.sound]
+Density.Balls.line  #[propext, Classical.choice, Quot.sound]
+Density.Balls.lower  #[propext, Classical.choice, Quot.sound]
+Density.Balls.min_enclosing  #[propext, Classical.choice, Quot.sound]
+Density.Balls.minimal  #[propext, Classical.choice, Quot.sound]
+Density.Balls.pair  #[propext, Classical.choice, Quot.sound]
+Density.Balls.universal  #[propext, Classical.choice, Quot.sound]
+Density.Closest.attained  #[propext, Classical.choice, Quot.sound]
+Density.Closest.pos  #[propext, Classical.choice, Quot.sound]
+Density.Closest.sep  #[propext, Classical.choice, Quot.sound]
+Density.Config.avoid  #[propext, Classical.choice, Quot.sound]
+Density.Config.card  #[propext, Classical.choice, Quot.sound]
+Density.Config.closed_bad  #[propext, Classical.choice, Quot.sound]
+Density.Config.force  #[propext, Classical.choice, Quot.sound]
+Density.Config.generic_near  #[propext, Classical.choice, Quot.sound]
+Density.Config.mem  #[propext, Classical.choice, Quot.sound]
+Density.Config.no_contraction  #[propext, Classical.choice, Quot.sound]
+Density.Config.perturb  #[propext, Classical.choice, Quot.sound]
+Density.Config.realization  #[propext, Classical.choice, Quot.sound]
+Density.Config.realizes  #[propext, Classical.choice, Quot.sound]
+Density.Config.robust  #[propext, Classical.choice, Quot.sound]
+Density.Copy.pos  #[propext, Classical.choice, Quot.sound]
+Density.Copy.scales  #[propext, Classical.choice, Quot.sound]
+Density.Design.alpha_eq  #[propext, Classical.choice, Quot.sound]
+Density.Design.ample  #[propext, Classical.choice, Quot.sound]
+Density.Design.blocks  #[propext, Classical.choice, Quot.sound]
+Density.Design.coeff_prod  #[propext, Classical.choice, Quot.sound]
+Density.Design.coeff_sum  #[propext, Classical.choice, Quot.sound]
+Density.Design.cross_lines  #[propext, Classical.choice, Quot.sound]
+Density.Design.dimension_975  #[propext, Classical.choice, Quot.sound]
+Density.Design.five  #[propext, Classical.choice, Quot.sound]
+Density.Design.grid_aux  #[propext, Classical.choice, Quot.sound]
+Density.Design.grid_count  #[propext, Classical.choice, Quot.sound]
+Density.Design.lemma_10  #[propext, Classical.choice, Quot.sound]
+Density.Design.line  #[propext, Classical.choice, Quot.sound]
+Density.Design.log_ratio  #[propext, Classical.choice, Quot.sound]
+Density.Design.lower_width  #[propext, Classical.choice, Quot.sound]
+Density.Design.minimum  #[propext, Classical.choice, Quot.sound]
+Density.Design.order_range  #[propext, Classical.choice, Quot.sound]
+Density.Design.parallel_lines  #[propext, Classical.choice, Quot.sound]
+Density.Design.prime_cop  #[propext, Classical.choice, Quot.sound]
+Density.Design.proposition_11  #[propext, Classical.choice, Quot.sound]
+Density.Design.ratio_upper  #[propext, Classical.choice, Quot.sound]
+Density.Design.round_down  #[propext, Classical.choice, Quot.sound]
+Density.Design.row_bounds  #[propext, Classical.choice, Quot.sound]
+Density.Design.row_error  #[propext, Classical.choice, Quot.sound]
+Density.Design.side_spec  #[propext, Classical.choice, Quot.sound]
+Density.Design.signs  #[propext, Classical.choice, Quot.sound]
+Density.Design.thin_sum  #[propext, Classical.choice, Quot.sound]
+Density.Design.unique_cross  #[propext, Classical.choice, Quot.sound]
+Density.Design.upper_width  #[propext, Classical.choice, Quot.sound]
+Density.Equality.aligned  #[propext, Classical.choice, Quot.sound]
+Density.Equality.ball_of_full  #[propext, Classical.choice, Quot.sound]
+Density.Equality.base_mix  #[propext, Classical.choice, Quot.sound]
+Density.Equality.cb  #[propext, Classical.choice, Quot.sound]
+Density.Equality.center  #[propext, Classical.choice, Quot.sound]
+Density.Equality.ch  #[propext, Classical.choice, Quot.sound]
+Density.Equality.cr  #[propext, Classical.choice, Quot.sound]
+Density.Equality.delta  #[propext, Classical.choice, Quot.sound]
+Density.Equality.ends  #[propext, Classical.choice, Quot.sound]
+Density.Equality.fold  #[propext, Classical.choice, Quot.sound]
+Density.Equality.inv  #[propext, Classical.choice, Quot.sound]
+Density.Equality.iso  #[propext, Classical.choice, Quot.sound]
+Density.Equality.rb  #[propext, Classical.choice, Quot.sound]
+Density.Equality.rh  #[propext, Classical.choice, Quot.sound]
+Density.Equality.step  #[propext, Classical.choice, Quot.sound]
+Density.Equality.symmetry  #[propext, Classical.choice, Quot.sound]
+Density.Equality.vol  #[propext, Classical.choice, Quot.sound]
+Density.Exact.cell_sound  #[propext, Classical.choice, Quot.sound]
+Density.Exact.checks  #[propext, Classical.choice, Quot.sound]
+Density.Exact.column_sound  #[propext, Classical.choice, Quot.sound]
+Density.Exact.deriv  #[propext, Classical.choice, Quot.sound]
+Density.Exact.impossible  #[propext, Classical.choice, Quot.sound]
+Density.Exact.integral_w  #[propext, Classical.choice, Quot.sound]
+Density.Exact.major  #[propext, Classical.choice, Quot.sound]
+Density.Exact.mass_eq  #[propext, Classical.choice, Quot.sound]
+Density.Exact.normalize  #[propext, Classical.choice, Quot.sound]
+Density.Exact.plus  #[propext, Classical.choice, Quot.sound]
+Density.Exact.positive  #[propext, Classical.choice, Quot.sound]
+Density.Exact.radius  #[propext, Classical.choice, Quot.sound]
+Density.Exact.rejected  #[propext, Classical.choice, Quot.sound]
+Density.Exact.rmono  #[propext, Classical.choice, Quot.sound]
+Density.Exact.scale  #[propext, Classical.choice, Quot.sound]
+Density.Exact.sign  #[propext, Classical.choice, Quot.sound]
+Density.Exact.sound  #[propext, Classical.choice, Quot.sound]
+Density.Exact.times  #[propext, Classical.choice, Quot.sound]
+Density.Exact.value  #[propext, Classical.choice, Quot.sound]
+Density.Exact.verified  #[propext, Classical.choice, Quot.sound]
+Density.Exact.weight_bound  #[propext, Classical.choice, Quot.sound]
+Density.Exact.wi  #[propext, Classical.choice, Quot.sound]
+Density.Exact.wpos  #[propext, Classical.choice, Quot.sound]
+Density.Exact.wstep  #[propext, Classical.choice, Quot.sound]
+Density.Exact.zero_tail  #[propext, Classical.choice, Quot.sound]
+Density.Family.exists_best  #[propext, Classical.choice, Quot.sound]
+Density.Family.min_cost  #[propext, Classical.choice, Quot.sound]
+Density.Family.pos  #[propext, Classical.choice, Quot.sound]
+Density.Family.volume_iff  #[propext, Classical.choice, Quot.sound]
+Density.Frame.algebra  #[propext, Classical.choice, Quot.sound]
+Density.Frame.finite_bound  #[propext, Classical.choice, Quot.sound]
+Density.Frame.frame_bound  #[propext, Classical.choice, Quot.sound]
+Density.Frame.kernel_four  #[propext, Classical.choice, Quot.sound]
+Density.Frame.kill  #[propext, Classical.choice, Quot.sound]
+Density.Frame.majorant  #[propext, Classical.choice, Quot.sound]
+Density.Frame.projection  #[propext, Classical.choice, Quot.sound]
+Density.Frame.trace_zero  #[propext, Classical.choice, Quot.sound]
+Density.Frame.weighted  #[propext, Classical.choice, Quot.sound]
+Density.Grid.cheap_sound  #[propext, Classical.choice, Quot.sound]
+Density.Grid.exclude  #[propext, Classical.choice, Quot.sound]
+Density.Grid.fits_box  #[propext, Classical.choice, Quot.sound]
+Density.Grid.ok_of_dist  #[propext, Classical.choice, Quot.sound]
+Density.Grid.plane_dist  #[propext, Classical.choice, Quot.sound]
+Density.Grid.pole_one  #[propext, Classical.choice, Quot.sound]
+Density.Grid.pole_zero  #[propext, Classical.choice, Quot.sound]
+Density.Grid.reject_sound  #[propext, Classical.choice, Quot.sound]
+Density.Grid.verified  #[propext, Classical.choice, Quot.sound]
+Density.Growth.centered  #[propext, Classical.choice, Quot.sound]
+Density.Growth.centered_exact  #[propext, Classical.choice, Quot.sound]
+Density.Growth.construction  #[propext, Classical.choice, Quot.sound]
+Density.Growth.convex_asymptotics  #[propext, Classical.choice, Quot.sound]
+Density.Growth.convex_growth  #[propext, Classical.choice, Quot.sound]
+Density.Growth.convex_sandwich  #[propext, Classical.choice, Quot.sound]
+Density.Growth.cut_bound  #[propext, Classical.choice, Quot.sound]
+Density.Growth.decay_lt  #[propext, Classical.choice, Quot.sound]
+Density.Growth.decay_pos  #[propext, Classical.choice, Quot.sound]
+Density.Growth.hull_bound  #[propext, Classical.choice, Quot.sound]
+Density.Growth.improves_high  #[propext, Classical.choice, Quot.sound]
+Density.Growth.loss  #[propext, Classical.choice, Quot.sound]
+Density.Growth.sandwich  #[propext, Classical.choice, Quot.sound]
+Density.Growth.simplex  #[propext, Classical.choice, Quot.sound]
+Density.Growth.small_cylinder  #[propext, Classical.choice, Quot.sound]
+Density.Growth.triangle  #[propext, Classical.choice, Quot.sound]
+Density.Growth.volume_of_linear  #[propext, Classical.choice, Quot.sound]
+Density.Growth.volume_order  #[propext, Classical.choice, Quot.sound]
+Density.IntPoly.at_one  #[propext, Classical.choice, Quot.sound]
+Density.IntPoly.deriv  #[propext, Classical.choice, Quot.sound]
+Density.IntPoly.impossible  #[propext, Classical.choice, Quot.sound]
+Density.IntPoly.mix_nonneg  #[propext, Classical.choice, Quot.sound]
+Density.IntPoly.plus  #[propext, Classical.choice, Quot.sound]
+Density.IntPoly.positive  #[propext, Classical.choice, Quot.sound]
+Density.IntPoly.scaled  #[propext, Classical.choice, Quot.sound]
+Density.IntPoly.sign  #[propext, Classical.choice, Quot.sound]
+Density.IntPoly.test_sound  #[propext, Classical.choice, Quot.sound]
+Density.IntPoly.times  #[propext, Classical.choice, Quot.sound]
+Density.IntPoly.trimmed  #[propext, Classical.choice, Quot.sound]
+Density.MatrixBound.distance_matrix  #[propext, Classical.choice, Quot.sound]
+Density.MatrixBound.entry  #[propext, Classical.choice, Quot.sound]
+Density.MatrixBound.fourth  #[propext, Classical.choice, Quot.sound]
+Density.MatrixBound.mass  #[propext, Classical.choice, Quot.sound]
+Density.MatrixBound.one_sided  #[propext, Classical.choice, Quot.sound]
+Density.MatrixBound.power_sum  #[propext, Classical.choice, Quot.sound]
+Density.MatrixBound.reproduce  #[propext, Classical.choice, Quot.sound]
+Density.MatrixBound.trace_bound  #[propext, Classical.choice, Quot.sound]
+Density.Packing.all_bounds  #[propext, Classical.choice, Quot.sound]
+Density.Packing.blichfeldt  #[propext, Classical.choice, Quot.sound]
+Density.Packing.common  #[propext, Classical.choice, Quot.sound]
+Density.Packing.compare_general  #[propext, Classical.choice, Quot.sound]
+Density.Packing.corollary_5  #[propext, Classical.choice, Quot.sound]
+Density.Packing.denominators  #[propext, Classical.choice, Quot.sound]
+Density.Packing.growth  #[propext, Classical.choice, Quot.sound]
+Density.Packing.horizontal  #[propext, Classical.choice, Quot.sound]
+Density.Packing.integrable  #[propext, Classical.choice, Quot.sound]
+Density.Packing.integral_weight  #[propext, Classical.choice, Quot.sound]
+Density.Packing.rp  #[propext, Classical.choice, Quot.sound]
+Density.Packing.rs  #[propext, Classical.choice, Quot.sound]
+Density.Packing.threshold_limit  #[propext, Classical.choice, Quot.sound]
+Density.Packing.vertical  #[propext, Classical.choice, Quot.sound]
+Density.PaperI.attainment_and_radius  #[propext, Classical.choice, Quot.sound]
+Density.PaperI.theorem_1_4  #[propext, Classical.choice, Quot.sound]
+Density.PaperI.theorem_1_5  #[propext, Classical.choice, Quot.sound]
+Density.PaperII.classification  #[propext, Classical.choice, Quot.sound]
+Density.PaperII.classification_high  #[propext, Classical.choice, Quot.sound]
+Density.PaperII.closest_pair  #[propext, Classical.choice, Quot.sound]
+Density.PaperII.counts_high  #[propext, Classical.choice, Quot.sound]
+Density.PaperII.counts_of_estimates  #[propext, Classical.choice, Quot.sound]
+Density.PaperII.counts_three  #[propext, Classical.choice, Quot.sound]
+Density.PaperII.density  #[propext, Classical.choice, Quot.sound]
+Density.PaperII.four_classification  #[propext, Classical.choice, Quot.sound]
+Density.PaperII.four_rigidity  #[propext, Classical.choice, Quot.sound]
+Density.PaperII.large  #[propext, Classical.choice, Quot.sound]
+Density.PaperII.large_high  #[propext, Classical.choice, Quot.sound]
+Density.PaperII.theorem_1  #[propext, Classical.choice, Quot.sound]
+Density.PaperII.three_of_upper  #[propext, Classical.choice, Quot.sound]
+Density.PaperII.three_upper  #[propext, Classical.choice, Quot.sound]
+Density.PaperIII.line  #[propext, Classical.choice, Quot.sound]
+Density.PaperIII.lower  #[propext, Classical.choice, Quot.sound]
+Density.PaperIII.theorem_1_4  #[propext, Classical.choice, Quot.sound]
+Density.PaperIII.theorem_1_5  #[propext, Classical.choice, Quot.sound]
+Density.PaperIV.disk_iff  #[propext, Classical.choice, Quot.sound]
+Density.PaperIV.lemma_5_2  #[propext, Classical.choice, Quot.sound]
+Density.PaperIV.only_disks  #[propext, Classical.choice, Quot.sound]
+Density.PaperIV.proposition_3_1  #[propext, Classical.choice, Quot.sound]
+Density.PaperIV.square_converse  #[propext, Classical.choice, Quot.sound]
+Density.PaperIV.theorem_1_4  #[propext, Classical.choice, Quot.sound]
+Density.PaperIV.theorem_1_5  #[propext, Classical.choice, Quot.sound]
+Density.PaperIV.theorem_1_5_values  #[propext, Classical.choice, Quot.sound]
+Density.PaperIV.theorem_1_6  #[propext, Classical.choice, Quot.sound]
+Density.PaperIV.theorem_1_6_of_counts  #[propext, Classical.choice, Quot.sound]
+Density.PaperIV.theorem_5_3  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.body  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.collision  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.convex_bounds  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.convex_first_order  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.convex_witness  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.corollary_2  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.diameter_maximum  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.distance_supremum  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.exact_excess  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.excess_upper  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.expansion_of_prime_window  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.first_order  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.lemma_7  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.log_small  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.maximum_count  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.proposition_5  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.proposition_5_of_realization  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.proposition_5_rho  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.second_coefficient  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.shortened  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.strict_necessary  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.strict_realization  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.sub_excess  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.taylor  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.theorem_1  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.theorem_3  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.tie_threshold  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.transfer  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.uniform_expansion  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.volume_asymptotics  #[propext, Classical.choice, Quot.sound]
+Density.Plane.area_constants  #[propext, Classical.choice, Quot.sound]
+Density.Plane.area_intervals  #[propext, Classical.choice, Quot.sound]
+Density.Plane.at_most_four  #[propext, Classical.choice, Quot.sound]
+Density.Plane.at_most_three  #[propext, Classical.choice, Quot.sound]
+Density.Plane.ball_constants  #[propext, Classical.choice, Quot.sound]
+Density.Plane.cap_two  #[propext, Classical.choice, Quot.sound]
+Density.Plane.disk_exact  #[propext, Classical.choice, Quot.sound]
+Density.Plane.fixed  #[propext, Classical.choice, Quot.sound]
+Density.Plane.four_tie  #[propext, Classical.choice, Quot.sound]
+Density.Plane.intervals  #[propext, Classical.choice, Quot.sound]
+Density.Plane.planar_copies  #[propext, Classical.choice, Quot.sound]
+Density.Plane.shape_constants  #[propext, Classical.choice, Quot.sound]
+Density.Plane.thin  #[propext, Classical.choice, Quot.sound]
+Density.Plane.uniform_exact  #[propext, Classical.choice, Quot.sound]
+Density.Plane.unit_area  #[propext, Classical.choice, Quot.sound]
+Density.Plane.volume_values  #[propext, Classical.choice, Quot.sound]
+Density.Polar.cont  #[propext, Classical.choice, Quot.sound]
+Density.Polar.cross  #[propext, Classical.choice, Quot.sound]
+Density.Polar.euclidean  #[propext, Classical.choice, Quot.sound]
+Density.Polar.flip_center  #[propext, Classical.choice, Quot.sound]
+Density.Polar.flip_dist  #[propext, Classical.choice, Quot.sound]
+Density.Polar.image_meas  #[propext, Classical.choice, Quot.sound]
+Density.Polar.improve  #[propext, Classical.choice, Quot.sound]
+Density.Polar.invol  #[propext, Classical.choice, Quot.sound]
+Density.Polar.isodiametric  #[propext, Classical.choice, Quot.sound]
+Density.Polar.preserve  #[propext, Classical.choice, Quot.sound]
+Density.Prism.all_limit  #[propext, Classical.choice, Quot.sound]
+Density.Prism.balance  #[propext, Classical.choice, Quot.sound]
+Density.Prism.ball_inc  #[propext, Classical.choice, Quot.sound]
+Density.Prism.ball_per  #[propext, Classical.choice, Quot.sound]
+Density.Prism.bound  #[propext, Classical.choice, Quot.sound]
+Density.Prism.card  #[propext, Classical.choice, Quot.sound]
+Density.Prism.closest  #[propext, Classical.choice, Quot.sound]
+Density.Prism.compact  #[propext, Classical.choice, Quot.sound]
+Density.Prism.cycle  #[propext, Classical.choice, Quot.sound]
+Density.Prism.diameter  #[propext, Classical.choice, Quot.sound]
+Density.Prism.distance  #[propext, Classical.choice, Quot.sound]
+Density.Prism.enclosed  #[propext, Classical.choice, Quot.sound]
+Density.Prism.extend  #[propext, Classical.choice, Quot.sound]
+Density.Prism.inc  #[propext, Classical.choice, Quot.sound]
+Density.Prism.inj  #[propext, Classical.choice, Quot.sound]
+Density.Prism.inside  #[propext, Classical.choice, Quot.sound]
+Density.Prism.large  #[propext, Classical.choice, Quot.sound]
+Density.Prism.mem  #[propext, Classical.choice, Quot.sound]
+Density.Prism.norm  #[propext, Classical.choice, Quot.sound]
+Density.Prism.norms  #[propext, Classical.choice, Quot.sound]
+Density.Prism.optimal_scale  #[propext, Classical.choice, Quot.sound]
+Density.Prism.pair_limit  #[propext, Classical.choice, Quot.sound]
+Density.Prism.pairs  #[propext, Classical.choice, Quot.sound]
+Density.Prism.perimeter  #[propext, Classical.choice, Quot.sound]
+Density.Prism.proposition_5_1  #[propext, Classical.choice, Quot.sound]
+Density.Prism.radius  #[propext, Classical.choice, Quot.sound]
+Density.Prism.seed_per  #[propext, Classical.choice, Quot.sound]
+Density.Prism.sep  #[propext, Classical.choice, Quot.sound]
+Density.Prism.sets  #[propext, Classical.choice, Quot.sound]
+Density.Prism.small  #[propext, Classical.choice, Quot.sound]
+Density.Prism.superior  #[propext, Classical.choice, Quot.sound]
+Density.Prism.triangle_limit  #[propext, Classical.choice, Quot.sound]
+Density.Prism.triples  #[propext, Classical.choice, Quot.sound]
+Density.Prism.volume_three  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.bootstrap  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.both_limits  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.corollary_bound  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.cylinder  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.ell_ratio  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.ell_top  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.eventually_good  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.example_975  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.invert  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.jung  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.leading  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.leading_lower  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.limits_of_quantitative  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.linear_limit  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.log_error  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.log_top  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.negligible  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.normalized  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.normalized_limit  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.ordered  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.preliminary  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.prime_window_of_gap  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.proposition_8  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.quantitative_of_gap  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.quantitative_of_prime_window  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.relative_limit  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.remainder  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.sharp_upper  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.witness  #[propext, Classical.choice, Quot.sound]
+Density.Sector.average  #[propext, Classical.choice, Quot.sound]
+Density.Sector.axis  #[propext, Classical.choice, Quot.sound]
+Density.Sector.cap_count  #[propext, Classical.choice, Quot.sound]
+Density.Sector.cone_three  #[propext, Classical.choice, Quot.sound]
+Density.Sector.finite  #[propext, Classical.choice, Quot.sound]
+Density.Sector.high_count  #[propext, Classical.choice, Quot.sound]
+Density.Sector.lift_dist  #[propext, Classical.choice, Quot.sound]
+Density.Sector.lift_unit  #[propext, Classical.choice, Quot.sound]
+Density.Sector.mc  #[propext, Classical.choice, Quot.sound]
+Density.Sector.mr  #[propext, Classical.choice, Quot.sound]
+Density.Sector.mt  #[propext, Classical.choice, Quot.sound]
+Density.Sector.norm_vec  #[propext, Classical.choice, Quot.sound]
+Density.Sector.ratio  #[propext, Classical.choice, Quot.sound]
+Density.Sector.rejoin  #[propext, Classical.choice, Quot.sound]
+Density.Sector.rotated  #[propext, Classical.choice, Quot.sound]
+Density.Sector.sector_lower  #[propext, Classical.choice, Quot.sound]
+Density.Sector.slices  #[propext, Classical.choice, Quot.sound]
+Density.Sector.split_vol  #[propext, Classical.choice, Quot.sound]
+Density.Sector.tent_vol  #[propext, Classical.choice, Quot.sound]
+Density.Sector.three_bound  #[propext, Classical.choice, Quot.sound]
+Density.Sector.vol_step  #[propext, Classical.choice, Quot.sound]
+Density.Sector.volume_ratio  #[propext, Classical.choice, Quot.sound]
+Density.Shape.D_pos  #[propext, Classical.choice, Quot.sound]
+Density.Shape.W_eq  #[propext, Classical.choice, Quot.sound]
+Density.Shape.a_le  #[propext, Classical.choice, Quot.sound]
+Density.Shape.a_pos  #[propext, Classical.choice, Quot.sound]
+Density.Shape.ball_of_a_eq  #[propext, Classical.choice, Quot.sound]
+Density.Shape.ball_regions  #[propext, Classical.choice, Quot.sound]
+Density.Shape.baseline  #[propext, Classical.choice, Quot.sound]
+Density.Shape.baseline_eq  #[propext, Classical.choice, Quot.sound]
+Density.Shape.best_iff  #[propext, Classical.choice, Quot.sound]
+Density.Shape.bounded  #[propext, Classical.choice, Quot.sound]
+Density.Shape.bounds  #[propext, Classical.choice, Quot.sound]
+Density.Shape.compact  #[propext, Classical.choice, Quot.sound]
+Density.Shape.compact_bound  #[propext, Classical.choice, Quot.sound]
+Density.Shape.constants  #[propext, Classical.choice, Quot.sound]
+Density.Shape.count_bounded  #[propext, Classical.choice, Quot.sound]
+Density.Shape.cover_pair  #[propext, Classical.choice, Quot.sound]
+Density.Shape.diam_pos  #[propext, Classical.choice, Quot.sound]
+Density.Shape.diam_region  #[propext, Classical.choice, Quot.sound]
+Density.Shape.diameter_attainment  #[propext, Classical.choice, Quot.sound]
+Density.Shape.diameter_lub  #[propext, Classical.choice, Quot.sound]
+Density.Shape.diameter_threshold  #[propext, Classical.choice, Quot.sound]
+Density.Shape.endpoints  #[propext, Classical.choice, Quot.sound]
+Density.Shape.exists_best  #[propext, Classical.choice, Quot.sound]
+Density.Shape.extend  #[propext, Classical.choice, Quot.sound]
+Density.Shape.factor  #[propext, Classical.choice, Quot.sound]
+Density.Shape.feasible_span  #[propext, Classical.choice, Quot.sound]
+Density.Shape.finite_second_order  #[propext, Classical.choice, Quot.sound]
+Density.Shape.fixed_shape  #[propext, Classical.choice, Quot.sound]
+Density.Shape.global_upper  #[propext, Classical.choice, Quot.sound]
+Density.Shape.line  #[propext, Classical.choice, Quot.sound]
+Density.Shape.lower  #[propext, Classical.choice, Quot.sound]
+Density.Shape.lower_attained_iff  #[propext, Classical.choice, Quot.sound]
+Density.Shape.lower_sup  #[propext, Classical.choice, Quot.sound]
+Density.Shape.min_scale  #[propext, Classical.choice, Quot.sound]
+Density.Shape.min_volume  #[propext, Classical.choice, Quot.sound]
+Density.Shape.minimal  #[propext, Classical.choice, Quot.sound]
+Density.Shape.near  #[propext, Classical.choice, Quot.sound]
+Density.Shape.near_theorem  #[propext, Classical.choice, Quot.sound]
+Density.Shape.normalized_config  #[propext, Classical.choice, Quot.sound]
+Density.Shape.order_iff  #[propext, Classical.choice, Quot.sound]
+Density.Shape.pair  #[propext, Classical.choice, Quot.sound]
+Density.Shape.positive  #[propext, Classical.choice, Quot.sound]
+Density.Shape.power_link  #[propext, Classical.choice, Quot.sound]
+Density.Shape.rate_eq  #[propext, Classical.choice, Quot.sound]
+Density.Shape.rate_pos  #[propext, Classical.choice, Quot.sound]
+Density.Shape.ratio  #[propext, Classical.choice, Quot.sound]
+Density.Shape.ratio_counts  #[propext, Classical.choice, Quot.sound]
+Density.Shape.ratio_max  #[propext, Classical.choice, Quot.sound]
+Density.Shape.realize  #[propext, Classical.choice, Quot.sound]
+Density.Shape.score_rate  #[propext, Classical.choice, Quot.sound]
+Density.Shape.selected_exists  #[propext, Classical.choice, Quot.sound]
+Density.Shape.span_le  #[propext, Classical.choice, Quot.sound]
+Density.Shape.strict_base  #[propext, Classical.choice, Quot.sound]
+Density.Shape.strict_threshold  #[propext, Classical.choice, Quot.sound]
+Density.Shape.tie  #[propext, Classical.choice, Quot.sound]
+Density.Shape.transport_best  #[propext, Classical.choice, Quot.sound]
+Density.Shape.transport_volumes  #[propext, Classical.choice, Quot.sound]
+Density.Shape.two_input  #[propext, Classical.choice, Quot.sound]
+Density.Shape.uniform_bound  #[propext, Classical.choice, Quot.sound]
+Density.Shape.uniform_near  #[propext, Classical.choice, Quot.sound]
+Density.Shape.universal  #[propext, Classical.choice, Quot.sound]
+Density.Shape.upper_attained  #[propext, Classical.choice, Quot.sound]
+Density.Shape.vol_upper  #[propext, Classical.choice, Quot.sound]
+Density.Shape.volume_iff  #[propext, Classical.choice, Quot.sound]
+Density.Shape.volume_region  #[propext, Classical.choice, Quot.sound]
+Density.Shape.volume_suprema  #[propext, Classical.choice, Quot.sound]
+Density.Shape.volume_theorem  #[propext, Classical.choice, Quot.sound]
+Density.Sharp.alternatives  #[propext, Classical.choice, Quot.sound]
+Density.Sharp.antipodal  #[propext, Classical.choice, Quot.sound]
+Density.Sharp.centroid  #[propext, Classical.choice, Quot.sound]
+Density.Sharp.classification  #[propext, Classical.choice, Quot.sound]
+Density.Sharp.constants  #[propext, Classical.choice, Quot.sound]
+Density.Sharp.density  #[propext, Classical.choice, Quot.sound]
+Density.Sharp.eight  #[propext, Classical.choice, Quot.sound]
+Density.Sharp.kernel_sign  #[propext, Classical.choice, Quot.sound]
+Density.Sharp.obtuse  #[propext, Classical.choice, Quot.sound]
+Density.Sharp.pair_of_radius  #[propext, Classical.choice, Quot.sound]
+Density.Sharp.pair_optimal  #[propext, Classical.choice, Quot.sound]
+Density.Sharp.rankin  #[propext, Classical.choice, Quot.sound]
+Density.Sharp.scaled_score  #[propext, Classical.choice, Quot.sound]
+Density.Sharp.separated_radius  #[propext, Classical.choice, Quot.sound]
+Density.Sharp.shell  #[propext, Classical.choice, Quot.sound]
+Density.Sharp.small_best  #[propext, Classical.choice, Quot.sound]
+Density.Sharp.small_radius  #[propext, Classical.choice, Quot.sound]
+Density.Sharp.spherical_lp  #[propext, Classical.choice, Quot.sound]
+Density.Sharp.three_tests  #[propext]
+Density.Sharp.two_radius  #[propext, Classical.choice, Quot.sound]
+Density.Simplex.apex_dist  #[propext, Classical.choice, Quot.sound]
+Density.Simplex.apex_norm  #[propext, Classical.choice, Quot.sound]
+Density.Simplex.card  #[propext, Classical.choice, Quot.sound]
+Density.Simplex.compact  #[propext, Classical.choice, Quot.sound]
+Density.Simplex.diam_le  #[propext, Classical.choice, Quot.sound]
+Density.Simplex.full  #[propext, Classical.choice, Quot.sound]
+Density.Simplex.norm_le  #[propext, Classical.choice, Quot.sound]
+Density.Simplex.sep  #[propext, Classical.choice, Quot.sound]
+Density.Simplex.t_eq  #[propext, Classical.choice, Quot.sound]
+Density.Simplex.uniform_lower  #[propext, Classical.choice, Quot.sound]
+Density.Three.exclude  #[propext, Classical.choice, Quot.sound]
+Density.Three.gram  #[propext, Classical.choice, Quot.sound]
+Density.Three.lp  #[propext, Classical.choice, Quot.sound]
+Density.Three.moment2  #[propext, Classical.choice, Quot.sound]
+Density.Three.moment3  #[propext, Classical.choice, Quot.sound]
+Density.Three.moment4  #[propext, Classical.choice, Quot.sound]
+Density.Three.upper  #[propext, Classical.choice, Quot.sound]
+Density.Witness.card_cross  #[propext, Classical.choice, Quot.sound]
+Density.Witness.covers  #[propext, Classical.choice, Quot.sound]
+Density.Witness.distance  #[propext, Classical.choice, Quot.sound]
+Density.Witness.gram  #[propext, Classical.choice, Quot.sound]
+Density.Witness.inj  #[propext, Classical.choice, Quot.sound]
+Density.Witness.norm_vertex  #[propext, Classical.choice, Quot.sound]
+Density.Witness.octahedron  #[propext, Classical.choice, Quot.sound]
+Density.Witness.radius_sq  #[propext, Classical.choice, Quot.sound]
+Density.Witness.small_count  #[propext, Classical.choice, Quot.sound]
+Density.Witness.tri_card  #[propext, Classical.choice, Quot.sound]
+Density.Witness.tri_full  #[propext, Classical.choice, Quot.sound]
+Density.Witness.tri_sep  #[propext, Classical.choice, Quot.sound]
+Density.Witness.triangle_lower  #[propext, Classical.choice, Quot.sound]
+Density.Witness.unit_best  #[propext, Classical.choice, Quot.sound]
+Density.Zonal.act  #[propext, Classical.choice, Quot.sound]
+Density.Zonal.along  #[propext, Classical.choice, Quot.sound]
+Density.Zonal.angle  #[propext, Classical.choice, Quot.sound]
+Density.Zonal.constant  #[propext, Classical.choice, Quot.sound]
+Density.Zonal.coordinate  #[propext, Classical.choice, Quot.sound]
+Density.Zonal.raising  #[propext, Classical.choice, Quot.sound]
+Density.Zonal.smooth  #[propext, Classical.choice, Quot.sound]
+Density.Zonal.start  #[propext, Classical.choice, Quot.sound]
+Density.Zonal.velocity  #[propext, Classical.choice, Quot.sound]
+Density.asCopy._proof_1  #[propext, Classical.choice, Quot.sound]
+Density.balls._proof_1  #[propext, Classical.choice, Quot.sound]
+Density.cap.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.count.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.disk._proof_1  #[propext, Classical.choice, Quot.sound]
+Density.disk._proof_2  #[propext, Classical.choice, Quot.sound]
+Density.disk._proof_3  #[propext, Classical.choice, Quot.sound]
+Density.disk.congr_simp  #[propext, Classical.choice, Quot.sound]
+Density.hits.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.rootTwo._proof_1  #[propext]
+Density.rootTwo.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.rotations.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.shapeOfCompact._proof_1  #[propext, Classical.choice, Quot.sound]
+Density.shapeOfCompact._proof_2  #[propext, Classical.choice, Quot.sound]
+Density.shapeOfCompact._proof_3  #[propext, Classical.choice, Quot.sound]
+Density.threshold._proof_1  #[propext]
+Density.threshold.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.unitVol._proof_1  #[propext, Classical.choice, Quot.sound]
+Density.unitVol._proof_2  #[propext, Classical.choice, Quot.sound]
+Density.unitVol.eq_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.CapThree.0.Density.Sector.slice3  #[propext, Classical.choice, Quot.sound]
+_private.Density.Checked.0.Density.Exact.dim10  #[propext, Classical.choice, Quot.sound]
+_private.Density.Checked.0.Density.Exact.dim11  #[propext, Classical.choice, Quot.sound]
+_private.Density.Checked.0.Density.Exact.dim4  #[propext, Classical.choice, Quot.sound]
+_private.Density.Checked.0.Density.Exact.dim5  #[propext, Classical.choice, Quot.sound]
+_private.Density.Checked.0.Density.Exact.dim6  #[propext, Classical.choice, Quot.sound]
+_private.Density.Checked.0.Density.Exact.dim7  #[propext, Classical.choice, Quot.sound]
+_private.Density.Checked.0.Density.Exact.dim8  #[propext, Classical.choice, Quot.sound]
+_private.Density.Checked.0.Density.Exact.dim9  #[propext, Classical.choice, Quot.sound]
+_private.Density.Copies.0.Density.Shape.cont_offset  #[propext, Classical.choice, Quot.sound]
+_private.Density.Core.0.Density.closest_exists._simp_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Core.0.Density.closest_exists._simp_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.DistanceMatrix.0.Density.MatrixBound.sym  #[propext, Classical.choice, Quot.sound]
+_private.Density.DistanceMatrix.0.Density.MatrixBound.trace_identity  #[propext, Classical.choice, Quot.sound]
+_private.Density.Extrema.0.Density.Shape.approach  #[propext, Classical.choice, Quot.sound]
+_private.Density.GridGeometry.0.Density.Grid.align  #[propext, Classical.choice, Quot.sound]
+_private.Density.GridGeometry.0.Density.Grid.coord  #[propext, Classical.choice, Quot.sound]
+_private.Density.GridGeometry.0.Density.Grid.in_cells  #[propext, Classical.choice, Quot.sound]
+_private.Density.High.0.Density.Sector.base  #[propext, Classical.choice, Quot.sound]
+_private.Density.Intervals.0.Density.Plane.restrict_best  #[propext, Classical.choice, Quot.sound]
+_private.Density.Isodiametric.0.Density.Polar.hole  #[propext, Classical.choice, Quot.sound]
+_private.Density.Isodiametric.0.Density.Polar.outside_small  #[propext, Classical.choice, Quot.sound]
+_private.Density.Mirror.0.Density.Polar.change_sq  #[propext, Classical.choice, Quot.sound]
+_private.Density.Mirror.0.Density.Polar.formula  #[propext, Classical.choice, Quot.sound]
+_private.Density.Moments.0.Density.MatrixBound.square_row  #[propext, Classical.choice, Quot.sound]
+_private.Density.Rigidity.0.Density.Sharp.reps  #[propext, Classical.choice, Quot.sound]
+_private.Density.Sharp.0.Density.Sharp.radial  #[propext, Classical.choice, Quot.sound]
+_private.Density.SmallRadius.0.Density.Sharp.growth  #[propext, Classical.choice, Quot.sound]
+_private.Density.SmallRadius.0.Density.Sharp.numeric  #[propext, Classical.choice, Quot.sound]
+_private.Density.Three.0.Density.Three.algebra  #[propext, Classical.choice, Quot.sound]
+_private.Density.Three.0.Density.Three.large_impossible  #[propext, Classical.choice, Quot.sound]
+_private.Density.Three.0.Density.Three.reduce  #[propext, Classical.choice, Quot.sound]
+_private.Density.ThreeLP.0.Density.Three.gap  #[propext, Classical.choice, Quot.sound]
+_private.Density.ThreeLP.0.Density.Three.row_bound  #[propext, Classical.choice, Quot.sound]
+_private.Density.UnitShape.0.Density.cross_lower._proof_1_1  #[propext, Quot.sound]
+_private.Density.Volumes.0.Density.Shape.far_pair  #[propext, Classical.choice, Quot.sound]
+_private.Density.Witnesses.0.Density.Witness.large  #[propext, Classical.choice, Quot.sound]
+_private.Density.Witnesses.0.Density.Witness.oct_small  #[propext, Classical.choice, Quot.sound]
+Density.Ball.mk.inj  #[propext, Classical.choice, Quot.sound]
+Density.Ball.mk.injEq  #[propext, Classical.choice, Quot.sound]
+Density.Ball.mk.sizeOf_spec  #[propext, Classical.choice, Quot.sound]
+Density.Config.Generic.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Config.Strict.inj  #[propext, Classical.choice, Quot.sound]
+Density.Config.Strict.near  #[propext, Classical.choice, Quot.sound]
+Density.Config.Test.bc  #[]
+Density.Config.Test.ia  #[]
+Density.Config.Test.ib  #[]
+Density.Config.Test.ic  #[]
+Density.Config.Test.ij  #[]
+Density.Config.Test.ik  #[]
+Density.Config.bad.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Config.instFintypeTest._proof_2  #[propext]
+Density.Config.points.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Config.thick._proof_2  #[propext, Classical.choice, Quot.sound]
+Density.Config.thick._proof_3  #[propext, Classical.choice, Quot.sound]
+Density.Config.thick.congr_simp  #[propext, Classical.choice, Quot.sound]
+Density.Copy.act.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Copy.mk.inj  #[propext, Classical.choice, Quot.sound]
+Density.Copy.mk.injEq  #[propext, Classical.choice, Quot.sound]
+Density.Copy.mk.sizeOf_spec  #[propext, Classical.choice, Quot.sound]
+Density.Design.UnitCode._proof_1  #[propext]
+Density.Design.UnitCode.count  #[propext, Classical.choice, Quot.sound]
+Density.Design.UnitCode.interval  #[propext, Classical.choice, Quot.sound]
+Density.Design.alpha.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Design.coef.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Design.exponent._proof_1  #[propext]
+Density.Design.order.eq_1  #[propext]
+Density.Design.ratio.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Design.repeats.eq_1  #[propext]
+Density.Design.rho.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Design.rows.eq_1  #[propext]
+Density.Design.weight.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Equality.Ends.bounds  #[propext, Classical.choice, Quot.sound]
+Density.Equality.Ends.l  #[propext, Classical.choice, Quot.sound]
+Density.Equality.Ends.left  #[propext, Classical.choice, Quot.sound]
+Density.Equality.Ends.r  #[propext, Classical.choice, Quot.sound]
+Density.Equality.Ends.right  #[propext, Classical.choice, Quot.sound]
+Density.Equality.Full.bd  #[propext, Classical.choice, Quot.sound]
+Density.Equality.Full.fill  #[propext, Classical.choice, Quot.sound]
+Density.Equality.Full.meas  #[propext, Classical.choice, Quot.sound]
+Density.Equality.Full.mix  #[propext, Classical.choice, Quot.sound]
+Density.Equality.Full.pos  #[propext, Classical.choice, Quot.sound]
+Density.Equality.Full.size  #[propext, Classical.choice, Quot.sound]
+Density.Equality.base.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Equality.ht._proof_1  #[propext]
+Density.Equality.ht.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Equality.refl.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Exact.I.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Exact.Model.inner_le  #[propext, Classical.choice, Quot.sound]
+Density.Exact.Model.inside  #[propext, Classical.choice, Quot.sound]
+Density.Exact.Model.localBound  #[propext, Classical.choice, Quot.sound]
+Density.Exact.Model.many  #[propext, Classical.choice, Quot.sound]
+Density.Exact.Model.pack  #[propext, Classical.choice, Quot.sound]
+Density.Exact.Model.pos  #[propext, Classical.choice, Quot.sound]
+Density.Exact.Model.sep  #[propext, Classical.choice, Quot.sound]
+Density.Exact.Model.size  #[propext, Classical.choice, Quot.sound]
+Density.Exact.W.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Exact.add.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Exact.add.eq_2  #[propext, Classical.choice, Quot.sound]
+Density.Exact.add.eq_3  #[propext, Classical.choice, Quot.sound]
+Density.Exact.add.eq_def  #[propext, Classical.choice, Quot.sound]
+Density.Exact.cell.eq_def  #[propext, Classical.choice, Quot.sound]
+Density.Exact.column.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Exact.column.eq_2  #[propext, Classical.choice, Quot.sound]
+Density.Exact.diff.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Exact.diff.eq_2  #[propext, Classical.choice, Quot.sound]
+Density.Exact.ev.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Exact.ev.eq_2  #[propext, Classical.choice, Quot.sound]
+Density.Exact.mul.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Exact.mul.eq_2  #[propext, Classical.choice, Quot.sound]
+Density.Exact.next.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Exact.rad.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Exact.strip.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Exact.strip.eq_2  #[propext, Classical.choice, Quot.sound]
+Density.Exact.wt.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Exact.zonal.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Exact.zonal.eq_2  #[propext, Classical.choice, Quot.sound]
+Density.Family.Best.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Family.VolumeBest._proof_1  #[propext, Classical.choice, Quot.sound]
+Density.Family.VolumeBest._proof_2  #[propext, Classical.choice, Quot.sound]
+Density.Family.VolumeBest.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Family.mk.inj  #[propext, Classical.choice, Quot.sound]
+Density.Family.mk.injEq  #[propext, Classical.choice, Quot.sound]
+Density.Family.mk.sizeOf_spec  #[propext, Classical.choice, Quot.sound]
+Density.Family.score.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Frame.fourth._proof_1  #[propext]
+Density.Frame.fourth._proof_2  #[propext]
+Density.Frame.fourth._proof_3  #[propext]
+Density.Frame.fourth._proof_4  #[propext]
+Density.Frame.fourth.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Grid.Bits.bit_mask  #[propext, Quot.sound]
+Density.Grid.Bits.bit_minus  #[propext, Quot.sound]
+Density.Grid.Bits.block_append  #[propext]
+Density.Grid.Bits.cover_sound  #[propext, Classical.choice, Quot.sound]
+Density.Grid.Bits.edge_eq  #[propext, Classical.choice, Quot.sound]
+Density.Grid.Bits.encode_bit  #[propext, Classical.choice, Quot.sound]
+Density.Grid.Bits.nonedge  #[propext, Quot.sound]
+Density.Grid.Bits.rows_eq  #[propext, Classical.choice, Quot.sound]
+Density.Grid.Bits.run_sound  #[propext, Classical.choice, Quot.sound]
+Density.Grid.Bits.verify_sound  #[propext, Classical.choice, Quot.sound]
+Density.Grid.Case10.result  #[propext, Classical.choice, Quot.sound]
+Density.Grid.Case11.result  #[propext, Classical.choice, Quot.sound]
+Density.Grid.Case5.result  #[propext, Classical.choice, Quot.sound]
+Density.Grid.Case6.result  #[propext, Classical.choice, Quot.sound]
+Density.Grid.Case7.result  #[propext, Classical.choice, Quot.sound]
+Density.Grid.Case8.result  #[propext, Classical.choice, Quot.sound]
+Density.Grid.Case9.result  #[propext, Classical.choice, Quot.sound]
+Density.Grid.Fits._proof_1  #[propext]
+Density.Grid.Fits.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Grid.box._proof_1  #[propext]
+Density.Grid.cheap.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Grid.cheap.eq_2  #[propext, Classical.choice, Quot.sound]
+Density.Grid.high.eq_1  #[propext]
+Density.Grid.low.eq_1  #[propext]
+Density.Grid.ok.eq_1  #[propext]
+Density.Grid.pole.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Grid.reject.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Grid.reject.eq_2  #[propext, Classical.choice, Quot.sound]
+Density.Grid.reject.eq_3  #[propext, Classical.choice, Quot.sound]
+Density.Grid.reject.eq_4  #[propext, Classical.choice, Quot.sound]
+Density.Grid.reject.eq_def  #[propext, Classical.choice, Quot.sound]
+Density.Growth.core._proof_1  #[propext]
+Density.Growth.decay._proof_1  #[propext]
+Density.Growth.decay._proof_2  #[propext]
+Density.Growth.decay.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.IntPoly.add.eq_1  #[]
+Density.IntPoly.add.eq_2  #[]
+Density.IntPoly.add.eq_3  #[]
+Density.IntPoly.add.eq_def  #[]
+Density.IntPoly.diff.eq_1  #[]
+Density.IntPoly.diff.eq_2  #[]
+Density.IntPoly.ev.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.IntPoly.ev.eq_2  #[propext, Classical.choice, Quot.sound]
+Density.IntPoly.mix.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.IntPoly.mix.eq_2  #[propext, Classical.choice, Quot.sound]
+Density.IntPoly.mul.eq_1  #[]
+Density.IntPoly.mul.eq_2  #[]
+Density.IntPoly.next.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.IntPoly.scale.eq_1  #[]
+Density.IntPoly.trim.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.IntPoly.trim.eq_2  #[propext, Classical.choice, Quot.sound]
+Density.IntPoly.valid.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.IntPoly.zonal.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.IntPoly.zonal.eq_2  #[propext, Classical.choice, Quot.sound]
+Density.MatrixBound.B._proof_1  #[propext]
+Density.MatrixBound.proj._proof_1  #[propext, Classical.choice, Quot.sound]
+Density.MatrixBound.proj.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Packing.U.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Packing.V.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Packing.a._proof_1  #[propext]
+Density.Packing.a._proof_2  #[propext]
+Density.Packing.a.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Packing.layer._proof_1  #[propext]
+Density.Packing.layer.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Packing.r._proof_1  #[propext]
+Density.Packing.r.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Packing.support.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Packing.weight.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.PaperII.Cross._proof_1  #[propext]
+Density.PaperII.FourRigidity._proof_1  #[propext]
+Density.PaperIV.OnlyDisks._proof_1  #[propext]
+Density.PaperIV.OnlyDisks._proof_2  #[propext]
+Density.PaperIV.OnlyDisks._proof_3  #[propext]
+Density.PaperIV.multipliers._proof_1  #[propext]
+Density.PaperIV.multipliers.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.Emax.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.PaperV.VolumeAsymptotics._proof_1  #[propext]
+Density.Polar.Good.finite  #[propext, Classical.choice, Quot.sound]
+Density.Polar.Good.inside  #[propext, Classical.choice, Quot.sound]
+Density.Polar.Good.meas  #[propext, Classical.choice, Quot.sound]
+Density.Polar.Good.size  #[propext, Classical.choice, Quot.sound]
+Density.Polar.Good.span  #[propext, Classical.choice, Quot.sound]
+Density.Polar.flip._proof_1  #[propext, Classical.choice, Quot.sound]
+Density.Polar.flip._proof_2  #[propext, Classical.choice, Quot.sound]
+Density.Polar.flip.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Prism.P.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Prism.R._proof_1  #[propext]
+Density.Prism.R._proof_2  #[propext]
+Density.Prism.body._proof_1  #[propext, Classical.choice, Quot.sound]
+Density.Prism.body._proof_2  #[propext]
+Density.Prism.body._proof_3  #[propext, Classical.choice, Quot.sound]
+Density.Prism.body._proof_4  #[propext, Classical.choice, Quot.sound]
+Density.Prism.body._proof_5  #[propext, Classical.choice, Quot.sound]
+Density.Prism.ds.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Prism.rad._proof_1  #[propext]
+Density.Prism.rad._proof_2  #[propext]
+Density.Prism.rad.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Prism.table.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Prism.x._proof_1  #[propext]
+Density.Prism.x.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.Gap12._proof_1  #[propext]
+Density.SecondOrder.Gap12._proof_2  #[propext]
+Density.SecondOrder.PrimeWindow._proof_1  #[propext]
+Density.SecondOrder.PrimeWindow._proof_2  #[propext]
+Density.SecondOrder.ell._proof_1  #[propext]
+Density.SecondOrder.ell.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.SecondOrder.lower._proof_1  #[propext]
+Density.SecondOrder.lower._proof_2  #[propext]
+Density.SecondOrder.lower._proof_3  #[propext]
+Density.SecondOrder.tau._proof_1  #[propext]
+Density.SecondOrder.upper._proof_1  #[propext]
+Density.Sector.cone.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Sector.lift.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Sector.split._proof_1  #[propext]
+Density.Sector.split.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Sector.vec._proof_1  #[propext]
+Density.Sector.vec.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Shape.D.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Shape.Isodiametry._proof_1  #[propext, Classical.choice, Quot.sound]
+Density.Shape.Isodiametry._proof_2  #[propext, Classical.choice, Quot.sound]
+Density.Shape.Isodiametry._proof_3  #[propext]
+Density.Shape.W._proof_1  #[propext, Classical.choice, Quot.sound]
+Density.Shape.W._proof_2  #[propext, Classical.choice, Quot.sound]
+Density.Shape.W.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Shape.a.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Shape.family._proof_1  #[propext, Classical.choice, Quot.sound]
+Density.Shape.mk.inj  #[propext, Classical.choice, Quot.sound]
+Density.Shape.mk.injEq  #[propext, Classical.choice, Quot.sound]
+Density.Shape.mk.sizeOf_spec  #[propext, Classical.choice, Quot.sound]
+Density.Shape.rate.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Shape.region.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Sharp.LargeCase._proof_1  #[propext]
+Density.Sharp.PairBall._proof_1  #[propext, Classical.choice, Quot.sound]
+Density.Simplex.apex._proof_1  #[propext]
+Density.Simplex.apex.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Simplex.carrier._proof_1  #[propext]
+Density.Simplex.point.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Simplex.point.eq_2  #[propext, Classical.choice, Quot.sound]
+Density.Simplex.shape._proof_1  #[propext, Classical.choice, Quot.sound]
+Density.Simplex.shape.congr_simp  #[propext, Classical.choice, Quot.sound]
+Density.Simplex.vertices.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Three.Pos.add  #[propext, Classical.choice, Quot.sound]
+Density.Witness.cross.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Witness.tri._proof_1  #[propext]
+Density.Witness.tri._proof_2  #[propext]
+Density.Witness.tri._proof_3  #[propext]
+Density.Witness.tri._proof_4  #[propext]
+Density.Witness.tri._proof_5  #[propext]
+Density.Witness.tri._proof_6  #[propext]
+Density.Witness.tri.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Witness.triangle.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Witness.unit._proof_1  #[propext, Classical.choice, Quot.sound]
+Density.Witness.vertex.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Zonal.Kernel._proof_1  #[propext]
+Density.Zonal.Kernel.nonneg  #[propext, Classical.choice, Quot.sound]
+Density.Zonal.path.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Zonal.raise.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Zonal.tangent.eq_1  #[propext, Classical.choice, Quot.sound]
+Density.Zonal.up.eq_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.AllDimensions.0.Density.Exact.normalize._proof_1_3  #[propext, Classical.choice, Quot.sound]
+_private.Density.AllDimensions.0.Density.PaperII.classification._proof_1_1  #[propext, Quot.sound]
+_private.Density.AllDimensions.0.Density.PaperII.large._proof_1_1  #[propext, Quot.sound]
+_private.Density.AllDimensions.0.Density.PaperII.large._proof_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.AllDimensions.0.Density.PaperII.large._proof_1_3  #[propext, Classical.choice, Quot.sound]
+_private.Density.AllDimensions.0.Density.PaperII.large._proof_1_4  #[propext, Classical.choice, Quot.sound]
+_private.Density.Antiprism.0.Density.Prism.closest._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Asymptotics.0.Density.SecondOrder.normalized_limit._simp_1_1  #[propext]
+_private.Density.Asymptotics.0.Density.SecondOrder.normalized_limit._simp_1_2  #[propext]
+_private.Density.Asymptotics.0.Density.SecondOrder.normalized_limit._simp_1_3  #[propext]
+_private.Density.Asymptotics.0.Density.SecondOrder.normalized_limit._simp_1_4  #[propext]
+_private.Density.Asymptotics.0.Density.SecondOrder.normalized_limit._simp_1_5  #[propext]
+_private.Density.Asymptotics.0.Density.SecondOrder.normalized_limit._simp_1_6  #[propext, Classical.choice, Quot.sound]
+_private.Density.Asymptotics.0.Density.SecondOrder.normalized_limit._simp_1_7  #[propext]
+_private.Density.Block.0.Density.Design.blocks._proof_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.Block.0.Density.Design.blocks._proof_1_3  #[propext, Classical.choice, Quot.sound]
+_private.Density.Block.0.Density.Design.blocks._simp_1_1  #[propext]
+_private.Density.Block.0.Density.Design.blocks._simp_1_4  #[propext, Quot.sound]
+_private.Density.Block.0.Density.Design.blocks._simp_1_5  #[propext, Quot.sound]
+_private.Density.Block.0.Density.Design.coeff_sum._proof_1_1  #[propext, Quot.sound]
+_private.Density.Block.0.Density.Design.coeff_sum._simp_1_3  #[propext, Quot.sound]
+_private.Density.Bootstrap.0.Density.SecondOrder.cylinder._simp_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Bootstrap.0.Density.SecondOrder.jung._abel_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Bridge.0.Density.Exact.rejected._proof_1_1  #[propext, Quot.sound]
+_private.Density.Bridge.0.Density.Exact.rejected._proof_1_2  #[propext, Quot.sound]
+_private.Density.Bridge.0.Density.Exact.rejected._proof_1_3  #[propext, Quot.sound]
+_private.Density.Checked.0.Density.Exact.dim10._proof_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Checked.0.Density.Exact.dim11._proof_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Checked.0.Density.Exact.dim4._proof_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Checked.0.Density.Exact.dim5._proof_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Checked.0.Density.Exact.dim6._proof_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Checked.0.Density.Exact.dim7._proof_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Checked.0.Density.Exact.dim8._proof_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Checked.0.Density.Exact.dim9._proof_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Checked.0.Density.Exact.verified._proof_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Checked.0.Density.Exact.verified._proof_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.Checked.0.Density.Exact.verified._simp_1  #[propext, Quot.sound]
+_private.Density.Classification.0.Density.Sharp.alternatives._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Classification.0.Density.Sharp.classification._proof_1_1  #[propext, Quot.sound]
+_private.Density.Classification.0.Density.Sharp.classification._proof_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.Classification.0.Density.Sharp.constants._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Classification.0.Density.Sharp.constants._proof_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.Classification.0.Density.Sharp.pair_of_radius._abel_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Comparison.0.Density.Packing.compare_general._proof_1_1  #[propext, Quot.sound]
+_private.Density.Comparison.0.Density.Packing.corollary_5._proof_1_1  #[propext, Quot.sound]
+_private.Density.Comparison.0.Density.Packing.denominators._proof_1_1  #[propext, Quot.sound]
+_private.Density.Comparison.0.Density.Packing.denominators._proof_1_2  #[propext, Quot.sound]
+_private.Density.Consequences.0.Density.PaperV.tie_threshold._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Consequences.0.Density.PaperV.tie_threshold._proof_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.Consequences.0.Density.Sector.volume_ratio._proof_1_1  #[propext, Quot.sound]
+_private.Density.Consequences.0.Density.Sector.volume_ratio._proof_1_2  #[propext, Quot.sound]
+_private.Density.Consequences.0.Density.Sector.volume_ratio._proof_1_3  #[propext, Quot.sound]
+_private.Density.Consequences.0.Density.Sector.volume_ratio._proof_1_4  #[propext, Quot.sound]
+_private.Density.ConvexGrowth.0.Density.Growth.centered_exact._simp_1_1  #[propext, Quot.sound]
+_private.Density.ConvexGrowth.0.Density.Growth.centered_exact._simp_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.ConvexGrowth.0.Density.Growth.convex_growth._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.ConvexGrowth.0.Density.Growth.loss._simp_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.ConvexGrowth.0.Density.Growth.volume_of_linear._simp_1_1  #[propext]
+_private.Density.ConvexGrowth.0.Density.Growth.volume_of_linear._simp_1_2  #[propext]
+_private.Density.ConvexGrowth.0.Density.Growth.volume_of_linear._simp_1_3  #[propext]
+_private.Density.ConvexGrowth.0.Density.Growth.volume_of_linear._simp_1_4  #[propext]
+_private.Density.ConvexGrowth.0.Density.Growth.volume_of_linear._simp_1_5  #[propext]
+_private.Density.ConvexGrowth.0.Density.Growth.volume_of_linear._simp_1_6  #[propext, Classical.choice, Quot.sound]
+_private.Density.ConvexGrowth.0.Density.Growth.volume_of_linear._simp_1_7  #[propext]
+_private.Density.ConvexVolume.0.Density.Growth.convex_asymptotics._simp_1_1  #[propext]
+_private.Density.ConvexVolume.0.Density.Growth.convex_asymptotics._simp_1_2  #[propext]
+_private.Density.ConvexVolume.0.Density.Growth.convex_asymptotics._simp_1_3  #[propext]
+_private.Density.ConvexVolume.0.Density.Growth.convex_asymptotics._simp_1_4  #[propext]
+_private.Density.ConvexVolume.0.Density.Growth.convex_asymptotics._simp_1_5  #[propext]
+_private.Density.ConvexVolume.0.Density.Growth.convex_asymptotics._simp_1_6  #[propext, Classical.choice, Quot.sound]
+_private.Density.ConvexVolume.0.Density.Growth.convex_asymptotics._simp_1_7  #[propext]
+_private.Density.ConvexVolume.0.Density.Growth.improves_high._proof_1_1  #[propext, Quot.sound]
+_private.Density.ConvexVolume.0.Density.Growth.improves_high._proof_1_2  #[propext, Quot.sound]
+_private.Density.ConvexVolume.0.Density.Growth.improves_high._proof_1_3  #[propext, Quot.sound]
+_private.Density.ConvexVolume.0.Density.Growth.improves_high._proof_1_4  #[propext, Quot.sound]
+_private.Density.ConvexVolume.0.Density.Growth.improves_high._proof_1_5  #[propext, Quot.sound]
+_private.Density.ConvexVolume.0.Density.Growth.improves_high._proof_1_6  #[propext, Quot.sound]
+_private.Density.ConvexVolume.0.Density.Growth.improves_high._proof_1_7  #[propext, Quot.sound]
+_private.Density.ConvexVolume.0.Density.Growth.small_cylinder._proof_1_1  #[propext, Quot.sound]
+_private.Density.ConvexVolume.0.Density.Growth.small_cylinder._proof_1_2  #[propext, Quot.sound]
+_private.Density.ConvexVolume.0.Density.Growth.small_cylinder._proof_1_3  #[propext, Quot.sound]
+_private.Density.ConvexVolume.0.Density.Growth.small_cylinder._proof_1_4  #[propext, Quot.sound]
+_private.Density.ConvexVolume.0.Density.Growth.small_cylinder._proof_1_5  #[propext, Quot.sound]
+_private.Density.ConvexVolume.0.Density.Growth.triangle._proof_1_1  #[propext, Quot.sound]
+_private.Density.ConvexVolume.0.Density.Growth.triangle._proof_1_2  #[propext, Quot.sound]
+_private.Density.ConvexVolume.0.Density.Growth.triangle._proof_1_3  #[propext, Classical.choice, Quot.sound]
+_private.Density.ConvexVolume.0.Density.Growth.triangle._proof_1_5  #[propext, Classical.choice, Quot.sound]
+_private.Density.ConvexVolume.0.Density.Growth.triangle._simp_1_4  #[propext, Classical.choice, Quot.sound]
+_private.Density.Copies.0.Density.Shape.offset.eq_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.CountLimits.0.Density.SecondOrder.normalized._simp_1_1  #[propext]
+_private.Density.CountLimits.0.Density.SecondOrder.normalized._simp_1_2  #[propext]
+_private.Density.CountLimits.0.Density.SecondOrder.normalized._simp_1_3  #[propext]
+_private.Density.CountLimits.0.Density.SecondOrder.normalized._simp_1_4  #[propext]
+_private.Density.CountLimits.0.Density.SecondOrder.normalized._simp_1_5  #[propext]
+_private.Density.CountLimits.0.Density.SecondOrder.normalized._simp_1_6  #[propext, Classical.choice, Quot.sound]
+_private.Density.CountLimits.0.Density.SecondOrder.normalized._simp_1_7  #[propext]
+_private.Density.DistanceMatrix.0.Density.MatrixBound.trace_identity._simp_1_1  #[propext, Quot.sound]
+_private.Density.Equality.0.Density.Equality.aligned._abel_1_5  #[propext, Classical.choice, Quot.sound]
+_private.Density.Equality.0.Density.Equality.aligned._proof_1_1  #[propext, Quot.sound]
+_private.Density.Equality.0.Density.Equality.aligned._proof_1_2  #[propext, Quot.sound]
+_private.Density.Equality.0.Density.Equality.aligned._proof_1_3  #[propext, Quot.sound]
+_private.Density.Equality.0.Density.Equality.aligned._proof_1_4  #[propext, Quot.sound]
+_private.Density.Equality.0.Density.Equality.aligned._proof_1_6  #[propext, Quot.sound]
+_private.Density.Equality.0.Density.Equality.aligned._proof_1_7  #[propext, Quot.sound]
+_private.Density.Equivalences.0.Density.PaperV.proposition_5_rho._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Equivalences.0.Density.PaperV.proposition_5_rho._proof_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.Equivalences.0.Density.PaperV.proposition_5_rho._proof_1_3  #[propext, Classical.choice, Quot.sound]
+_private.Density.Equivalences.0.Density.PaperV.proposition_5_rho._proof_1_4  #[propext, Classical.choice, Quot.sound]
+_private.Density.ExactPoly.0.Density.Exact.sound._simp_1_5  #[propext, Quot.sound]
+_private.Density.ExactPoly.0.Density.Exact.zero_tail._simp_1_1  #[propext]
+_private.Density.Excess.0.Density.PaperV.collision._proof_1_1  #[propext, Quot.sound]
+_private.Density.Excess.0.Density.PaperV.collision._proof_1_2  #[propext, Quot.sound]
+_private.Density.Excess.0.Density.PaperV.collision._proof_1_3  #[propext, Quot.sound]
+_private.Density.Excess.0.Density.PaperV.exact_excess._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Excess.0.Density.PaperV.strict_realization._proof_1_1  #[propext, Quot.sound]
+_private.Density.Excess.0.Density.PaperV.transfer._proof_1_1  #[propext, Quot.sound]
+_private.Density.Expansion.0.Density.PaperV.convex_first_order._proof_1_1  #[propext, Quot.sound]
+_private.Density.Expansion.0.Density.PaperV.uniform_expansion._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.FiniteCode.0.Density.Design.dimension_975._proof_1_2  #[propext, Quot.sound]
+_private.Density.FiniteCode.0.Density.Design.five._proof_1_1  #[propext, Quot.sound]
+_private.Density.FiniteCode.0.Density.Design.lemma_10._proof_1_1  #[propext, Quot.sound]
+_private.Density.FiniteCode.0.Density.Design.lemma_10._proof_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.Frame.0.Density.Frame.frame_bound._simp_1_1  #[propext]
+_private.Density.Frame.0.Density.Frame.frame_bound._simp_1_2  #[propext]
+_private.Density.Frame.0.Density.Frame.frame_bound._simp_1_3  #[propext]
+_private.Density.Frame.0.Density.Frame.frame_bound._simp_1_4  #[propext]
+_private.Density.Frame.0.Density.Frame.frame_bound._simp_1_5  #[propext]
+_private.Density.Frame.0.Density.Frame.frame_bound._simp_1_6  #[propext, Classical.choice, Quot.sound]
+_private.Density.Frame.0.Density.Frame.frame_bound._simp_1_7  #[propext]
+_private.Density.Frame.0.Density.Frame.frame_bound._simp_1_8  #[propext, Quot.sound]
+_private.Density.Frame.0.Density.Frame.frame_bound._simp_1_9  #[propext, Quot.sound]
+_private.Density.Generic.0.Density.Config.no_contraction._proof_1_1  #[propext, Quot.sound]
+_private.Density.Generic.0.Density.Config.no_contraction._proof_1_2  #[propext, Quot.sound]
+_private.Density.Generic.0.Density.Config.no_contraction._proof_1_3  #[propext, Quot.sound]
+_private.Density.Geometry.0.Density.Shape.cover_pair._abel_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Geometry.0.Density.Shape.cover_pair._abel_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.Grid.0.Density.Grid.cheap_sound._proof_1_4  #[propext, Quot.sound]
+_private.Density.Grid.0.Density.Grid.cheap_sound._proof_1_5  #[propext, Quot.sound]
+_private.Density.Grid.0.Density.Grid.cheap_sound._simp_1_3  #[propext, Quot.sound]
+_private.Density.Grid.0.Density.Grid.reject_sound._proof_1_5  #[propext, Quot.sound]
+_private.Density.GridGeometry.0.Density.Grid.exclude._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.GridGeometry.0.Density.Grid.exclude._proof_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.GridGeometry.0.Density.Grid.in_cells._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.GridGeometry.0.Density.Grid.in_cells._proof_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.GridGeometry.0.Density.Grid.in_cells._proof_1_3  #[propext, Classical.choice, Quot.sound]
+_private.Density.GridGeometry.0.Density.Grid.in_cells._proof_1_4  #[propext, Classical.choice, Quot.sound]
+_private.Density.High.0.Density.PaperII.classification_high._proof_1_1  #[propext, Quot.sound]
+_private.Density.High.0.Density.PaperII.counts_high._proof_1_1  #[propext, Quot.sound]
+_private.Density.High.0.Density.PaperII.counts_high._proof_1_2  #[propext, Quot.sound]
+_private.Density.High.0.Density.Sector.ratio._proof_1_1  #[propext, Quot.sound]
+_private.Density.High.0.Density.Sector.ratio._proof_1_2  #[propext, Quot.sound]
+_private.Density.High.0.Density.Sector.ratio._proof_1_3  #[propext, Quot.sound]
+_private.Density.High.0.Density.Sector.ratio._proof_1_4  #[propext, Quot.sound]
+_private.Density.High.0.Density.Sector.ratio._proof_1_5  #[propext, Quot.sound]
+_private.Density.Incidence.0.Density.Design.cross_lines._simp_1_2  #[propext]
+_private.Density.Incidence.0.Density.Design.cross_lines._simp_1_3  #[propext]
+_private.Density.Incidence.0.Density.Design.grid_aux._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Incidence.0.Density.Design.grid_aux._proof_1_3  #[propext, Classical.choice, Quot.sound]
+_private.Density.Incidence.0.Density.Design.grid_aux._proof_1_4  #[propext, Classical.choice, Quot.sound]
+_private.Density.Incidence.0.Density.Design.grid_aux._simp_1_2  #[]
+_private.Density.Incidence.0.Density.Design.parallel_lines._simp_1_2  #[propext, Quot.sound]
+_private.Density.Incidence.0.Density.Design.parallel_lines._simp_1_3  #[propext, Classical.choice, Quot.sound]
+_private.Density.IntegerPoly.0.Density.IntPoly.impossible._simp_1_2  #[propext]
+_private.Density.IntegerPoly.0.Density.IntPoly.mix_nonneg._simp_1_5  #[propext, Quot.sound]
+_private.Density.Isodiametric.0.Density.Polar.outside_small._simp_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.LinearLimit.0.Density.SecondOrder.linear_limit._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.LinearLimit.0.Density.SecondOrder.preliminary._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.LinearLimit.0.Density.SecondOrder.preliminary._simp_1_2  #[propext]
+_private.Density.LinearLimit.0.Density.SecondOrder.preliminary._simp_1_3  #[propext]
+_private.Density.LinearLimit.0.Density.SecondOrder.preliminary._simp_1_4  #[propext]
+_private.Density.LinearLimit.0.Density.SecondOrder.preliminary._simp_1_5  #[propext]
+_private.Density.LinearLimit.0.Density.SecondOrder.preliminary._simp_1_6  #[propext]
+_private.Density.LinearLimit.0.Density.SecondOrder.preliminary._simp_1_7  #[propext, Classical.choice, Quot.sound]
+_private.Density.LinearLimit.0.Density.SecondOrder.preliminary._simp_1_8  #[propext]
+_private.Density.LinearLimit.0.Density.SecondOrder.proposition_8._proof_1_1  #[propext, Quot.sound]
+_private.Density.LinearLimit.0.Density.SecondOrder.proposition_8._simp_1_2  #[propext]
+_private.Density.LinearLimit.0.Density.SecondOrder.proposition_8._simp_1_3  #[propext]
+_private.Density.LinearLimit.0.Density.SecondOrder.proposition_8._simp_1_4  #[propext]
+_private.Density.LinearLimit.0.Density.SecondOrder.proposition_8._simp_1_5  #[propext]
+_private.Density.LinearLimit.0.Density.SecondOrder.proposition_8._simp_1_6  #[propext]
+_private.Density.LinearLimit.0.Density.SecondOrder.proposition_8._simp_1_7  #[propext, Classical.choice, Quot.sound]
+_private.Density.LinearLimit.0.Density.SecondOrder.proposition_8._simp_1_8  #[propext]
+_private.Density.Lower.0.Density.Design.grid_count._proof_1_1  #[propext, Quot.sound]
+_private.Density.Lower.0.Density.Design.row_bounds._proof_1_3  #[propext, Quot.sound]
+_private.Density.Lower.0.Density.Design.row_bounds._proof_1_4  #[propext, Quot.sound]
+_private.Density.Mirror.0.Density.Polar.change_sq._abel_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Mirror.0.Density.Polar.invol._abel_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Mirror.0.Density.Polar.invol._abel_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.Mirror.0.Density.Polar.side._proof_1  #[propext]
+_private.Density.Mirror.0.Density.Polar.side.eq_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Moments.0.Density.MatrixBound.features._proof_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Moments.0.Density.MatrixBound.features.eq_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Moments.0.Density.MatrixBound.power_sum._simp_1_1  #[propext, Quot.sound]
+_private.Density.Moments.0.Density.MatrixBound.power_sum._simp_1_2  #[propext, Quot.sound]
+_private.Density.Packing.0.Density.Packing.horizontal._simp_1_3  #[propext, Classical.choice, Quot.sound]
+_private.Density.Packing.0.Density.Packing.integral_weight._proof_1_1  #[propext, Quot.sound]
+_private.Density.PaperII.0.Density.PaperII.counts_of_estimates._proof_1_1  #[propext, Quot.sound]
+_private.Density.PaperII.0.Density.PaperII.counts_of_estimates._proof_1_2  #[propext, Quot.sound]
+_private.Density.PaperII.0.Density.PaperII.three_of_upper._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.PaperIII.0.Density.PaperIII.line._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.PaperIV.0.Density.PaperIV.theorem_1_6_of_counts._proof_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.PaperIV.0.Density.PaperIV.theorem_1_6_of_counts._proof_1_3  #[propext, Classical.choice, Quot.sound]
+_private.Density.PaperIV.0.Density.PaperIV.theorem_1_6_of_counts._proof_1_4  #[propext, Classical.choice, Quot.sound]
+_private.Density.PaperV.0.Density.PaperV.strict_necessary._proof_1_1  #[propext, Quot.sound]
+_private.Density.PaperV.0.Density.PaperV.strict_necessary._proof_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.Planar.0.Density.Plane.at_most_three._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Planar.0.Density.Plane.at_most_three._proof_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.PlanarTests.0.Density.Grid.Case10.b0  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case10.b100  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case10.b120  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case10.b140  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case10.b160  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case10.b180  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case10.b20  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case10.b200  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case10.b220  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case10.b40  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case10.b60  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case10.b80  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case10.matrix_check  #[propext, Classical.choice, Quot.sound]
+_private.Density.PlanarTests.0.Density.Grid.Case10.tree_check  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case10.vertex_check  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case11.b0  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case11.b100  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case11.b120  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case11.b140  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case11.b160  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case11.b180  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case11.b20  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case11.b40  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case11.b60  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case11.b80  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case11.matrix_check  #[propext, Classical.choice, Quot.sound]
+_private.Density.PlanarTests.0.Density.Grid.Case11.tree_check  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case11.vertex_check  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case5.b0  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case5.b100  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case5.b120  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case5.b140  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case5.b160  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case5.b180  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case5.b20  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case5.b200  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case5.b40  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case5.b60  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case5.b80  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case5.matrix_check  #[propext, Classical.choice, Quot.sound]
+_private.Density.PlanarTests.0.Density.Grid.Case5.tree_check  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case5.vertex_check  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case6.b0  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case6.b100  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case6.b120  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case6.b20  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case6.b40  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case6.b60  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case6.b80  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case6.matrix_check  #[propext, Classical.choice, Quot.sound]
+_private.Density.PlanarTests.0.Density.Grid.Case6.tree_check  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case6.vertex_check  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case7.b0  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case7.b20  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case7.b40  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case7.b60  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case7.b80  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case7.matrix_check  #[propext, Classical.choice, Quot.sound]
+_private.Density.PlanarTests.0.Density.Grid.Case7.tree_check  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case7.vertex_check  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case8.b0  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case8.b100  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case8.b20  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case8.b40  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case8.b60  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case8.b80  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case8.matrix_check  #[propext, Classical.choice, Quot.sound]
+_private.Density.PlanarTests.0.Density.Grid.Case8.tree_check  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case8.vertex_check  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case9.b0  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case9.b100  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case9.b120  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case9.b140  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case9.b160  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case9.b20  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case9.b40  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case9.b60  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case9.b80  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case9.matrix_check  #[propext, Classical.choice, Quot.sound]
+_private.Density.PlanarTests.0.Density.Grid.Case9.tree_check  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case9.vertex_check  #[propext]
+_private.Density.Polarize.0.Density.Polar.improve._simp_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Polarize.0.Density.Polar.improve._simp_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.PrismBody.0.Density.Prism.enclosed._simp_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.PrismBody.0.Density.Prism.extend._abel_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.PrismBody.0.Density.Prism.small._simp_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.PrismOptimal.0.Density.PaperIV.theorem_5_3._proof_1_1  #[propext, Quot.sound]
+_private.Density.PrismOptimal.0.Density.PaperIV.theorem_5_3._proof_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.PrismOptimal.0.Density.Prism.all_limit._simp_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.PrismOptimal.0.Density.Prism.optimal_scale._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.PrismOptimal.0.Density.Prism.optimal_scale._proof_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.PrismOptimal.0.Density.Prism.optimal_scale._proof_1_6  #[propext, Classical.choice, Quot.sound]
+_private.Density.PrismOptimal.0.Density.Prism.optimal_scale._proof_1_7  #[propext, Classical.choice, Quot.sound]
+_private.Density.PrismOptimal.0.Density.Prism.optimal_scale._proof_1_8  #[propext, Classical.choice, Quot.sound]
+_private.Density.PrismOptimal.0.Density.Prism.optimal_scale._simp_1_3  #[propext, Classical.choice, Quot.sound]
+_private.Density.PrismOptimal.0.Density.Prism.optimal_scale._simp_1_4  #[propext, Classical.choice, Quot.sound]
+_private.Density.PrismOptimal.0.Density.Prism.optimal_scale._simp_1_5  #[propext]
+_private.Density.PrismOptimal.0.Density.Prism.triangle_limit._simp_1_1  #[]
+_private.Density.PrismTests.0.Density.Prism.norms._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.PrismTests.0.Density.Prism.pairs._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.PrismTests.0.Density.Prism.sets._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.PrismTests.0.Density.Prism.triples._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Projection.0.Density.Frame.finite_bound._proof_1_3  #[propext, Classical.choice, Quot.sound]
+_private.Density.Projection.0.Density.Frame.finite_bound._proof_1_4  #[propext, Classical.choice, Quot.sound]
+_private.Density.Projection.0.Density.Frame.finite_bound._simp_1_5  #[propext, Classical.choice, Quot.sound]
+_private.Density.Projection.0.Density.Frame.finite_bound._simp_1_6  #[propext, Quot.sound]
+_private.Density.Projection.0.Density.Frame.kill._simp_1_1  #[propext, Quot.sound]
+_private.Density.Projection.0.Density.Frame.trace_zero._simp_1_1  #[propext, Quot.sound]
+_private.Density.Quartic.0.Density.Frame.weighted._simp_1_1  #[propext, Quot.sound]
+_private.Density.Quartic.0.Density.Frame.weighted._simp_1_2  #[propext, Quot.sound]
+_private.Density.Radius.0.Density.Exact.radius._simp_1_3  #[]
+_private.Density.Radius.0.Density.Exact.weight_bound._simp_1_1  #[propext, Quot.sound]
+_private.Density.Radius.0.Density.Exact.weight_bound._simp_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.Radius.0.Density.Exact.weight_bound._simp_1_3  #[propext, Classical.choice, Quot.sound]
+_private.Density.Raising.0.Density.Zonal.act._simp_1_2  #[propext, Quot.sound]
+_private.Density.Raising.0.Density.Zonal.raising._simp_1_1  #[propext, Quot.sound]
+_private.Density.Ratio.0.Density.Design.lower_width._proof_1_1  #[propext, Quot.sound]
+_private.Density.Ratio.0.Density.Design.lower_width._proof_1_2  #[propext, Quot.sound]
+_private.Density.Ratio.0.Density.Design.minimum._proof_1_1  #[propext, Quot.sound]
+_private.Density.Ratio.0.Density.Design.row_error._proof_1_1  #[propext, Quot.sound]
+_private.Density.Ratio.0.Density.Design.row_error._proof_1_2  #[propext, Quot.sound]
+_private.Density.Ratio.0.Density.Design.upper_width._proof_1_1  #[propext, Quot.sound]
+_private.Density.Ratio.0.Density.Design.upper_width._proof_1_2  #[propext, Quot.sound]
+_private.Density.RatioLimit.0.Density.Design.ratio_upper._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.RatioLimit.0.Density.Design.ratio_upper._simp_1_2  #[propext]
+_private.Density.RatioLimit.0.Density.Design.ratio_upper._simp_1_3  #[propext]
+_private.Density.RatioLimit.0.Density.Design.ratio_upper._simp_1_4  #[propext]
+_private.Density.RatioLimit.0.Density.Design.ratio_upper._simp_1_5  #[propext]
+_private.Density.RatioLimit.0.Density.Design.ratio_upper._simp_1_6  #[propext]
+_private.Density.RatioLimit.0.Density.Design.ratio_upper._simp_1_7  #[propext, Classical.choice, Quot.sound]
+_private.Density.RatioLimit.0.Density.Design.ratio_upper._simp_1_8  #[propext]
+_private.Density.Realization.0.Density.Config.avoid._proof_1_1  #[propext, Quot.sound]
+_private.Density.Realization.0.Density.Config.avoid._proof_1_2  #[propext, Quot.sound]
+_private.Density.Realization.0.Density.Config.avoid._proof_1_3  #[propext, Quot.sound]
+_private.Density.Realization.0.Density.Config.avoid._proof_1_4  #[propext, Quot.sound]
+_private.Density.Realization.0.Density.Config.force._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Realization.0.Density.Config.thick._proof_1  #[propext, Quot.sound]
+_private.Density.Results.0.Density.Shape.line._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Rigidity.0.Density.PaperII.four_rigidity._simp_1_1  #[propext]
+_private.Density.Rigidity.0.Density.Sharp.antipodal._proof_1_1  #[propext, Quot.sound]
+_private.Density.Rigidity.0.Density.Sharp.antipodal._proof_1_2  #[propext, Quot.sound]
+_private.Density.Rigidity.0.Density.Sharp.antipodal._proof_1_3  #[propext, Quot.sound]
+_private.Density.Rigidity.0.Density.Sharp.antipodal._proof_1_4  #[propext, Quot.sound]
+_private.Density.Rigidity.0.Density.Sharp.antipodal._proof_1_5  #[propext, Quot.sound]
+_private.Density.Rigidity.0.Density.Sharp.rankin._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Rigidity.0.Density.Sharp.rankin._proof_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.Rigidity.0.Density.Sharp.reps._proof_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.Rigidity.0.Density.Sharp.reps._simp_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Sectors.0.Density.Sector.average._simp_1_3  #[propext, Classical.choice, Quot.sound]
+_private.Density.Sectors.0.Density.Sector.average._simp_1_4  #[propext, Classical.choice, Quot.sound]
+_private.Density.Sectors.0.Density.Sector.finite._simp_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Sectors.0.Density.Sector.tent_vol._simp_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Sharp.0.Density.Sharp.centroid._simp_1_1  #[propext, Quot.sound]
+_private.Density.Sharp.0.Density.Sharp.spherical_lp._simp_1_1  #[propext, Quot.sound]
+_private.Density.SharpLimit.0.Density.SecondOrder.sharp_upper._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.SharpLimit.0.Density.SecondOrder.sharp_upper._proof_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.SharpLimit.0.Density.SecondOrder.sharp_upper._proof_1_3  #[propext, Classical.choice, Quot.sound]
+_private.Density.ShortEdge.0.Density.PaperV.convex_witness._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Simplex.0.Density.Simplex.full._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Simplex.0.Density.Simplex.uniform_lower._proof_1_1  #[propext, Quot.sound]
+_private.Density.SmallRadius.0.Density.Sharp.growth._proof_1_1  #[propext, Quot.sound]
+_private.Density.SmallRadius.0.Density.Sharp.numeric._proof_1_1  #[propext, Quot.sound]
+_private.Density.SmallRadius.0.Density.Sharp.numeric._proof_1_2  #[propext, Quot.sound]
+_private.Density.SmallRadius.0.Density.Sharp.numeric._proof_1_3  #[propext, Quot.sound]
+_private.Density.SmallRadius.0.Density.Sharp.obtuse._simp_1_1  #[]
+_private.Density.SmallRadius.0.Density.Sharp.obtuse._simp_1_2  #[propext, Quot.sound]
+_private.Density.SmallRadius.0.Density.Sharp.small_radius._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Square.0.Density.PaperIV.proposition_3_1._simp_1_1  #[propext]
+_private.Density.Square.0.Density.PaperIV.square_converse._abel_1_3  #[propext, Classical.choice, Quot.sound]
+_private.Density.Square.0.Density.PaperIV.square_converse._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Square.0.Density.PaperIV.square_converse._proof_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.Three.0.Density.Three.reduce._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Three.0.Density.Three.reduce._proof_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.Three.0.Density.Three.reduce._proof_1_3  #[propext, Classical.choice, Quot.sound]
+_private.Density.Three.0.Density.Three.reduce._proof_1_4  #[propext, Classical.choice, Quot.sound]
+_private.Density.Three.0.Density.Three.reduce._proof_1_5  #[propext, Classical.choice, Quot.sound]
+_private.Density.ThreeLP.0.Density.Three.exclude._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.ThreeLP.0.Density.Three.lp._simp_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.ThreeLP.0.Density.Three.lp._simp_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.ThreeLP.0.Density.Three.lp._simp_1_3  #[propext, Quot.sound]
+_private.Density.ThreeLP.0.Density.Three.lp._simp_1_4  #[propext, Quot.sound]
+_private.Density.ThreeMoments.0.Density.Three.gram._simp_1_1  #[propext, Quot.sound]
+_private.Density.ThreeMoments.0.Density.Three.gram._simp_1_2  #[propext, Quot.sound]
+_private.Density.Triangle.0.Density.Witness.tri_full._proof_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.Triangle.0.Density.Witness.tri_full._proof_1_3  #[propext, Classical.choice, Quot.sound]
+_private.Density.VolumeConsequences.0.Density.Shape.ratio_counts._simp_1_1  #[propext]
+_private.Density.VolumeConsequences.0.Density.Shape.ratio_counts._simp_1_2  #[propext]
+_private.Density.VolumeConsequences.0.Density.Shape.ratio_counts._simp_1_3  #[propext]
+_private.Density.VolumeConsequences.0.Density.Shape.ratio_counts._simp_1_4  #[propext]
+_private.Density.VolumeConsequences.0.Density.Shape.ratio_counts._simp_1_5  #[propext]
+_private.Density.VolumeConsequences.0.Density.Shape.ratio_counts._simp_1_6  #[propext, Classical.choice, Quot.sound]
+_private.Density.VolumeConsequences.0.Density.Shape.ratio_counts._simp_1_7  #[propext]
+_private.Density.Volumes.0.Density.Shape.W_eq._simp_1_10  #[propext]
+_private.Density.Volumes.0.Density.Shape.W_eq._simp_1_4  #[propext]
+_private.Density.Volumes.0.Density.Shape.W_eq._simp_1_5  #[propext]
+_private.Density.Volumes.0.Density.Shape.W_eq._simp_1_6  #[propext]
+_private.Density.Volumes.0.Density.Shape.W_eq._simp_1_7  #[propext]
+_private.Density.Volumes.0.Density.Shape.W_eq._simp_1_8  #[propext]
+_private.Density.Volumes.0.Density.Shape.W_eq._simp_1_9  #[propext, Classical.choice, Quot.sound]
+_private.Density.Volumes.0.Density.Shape.factor._simp_1_2  #[propext]
+_private.Density.Volumes.0.Density.Shape.factor._simp_1_3  #[propext]
+_private.Density.Volumes.0.Density.Shape.factor._simp_1_4  #[propext]
+_private.Density.Volumes.0.Density.Shape.factor._simp_1_5  #[propext]
+_private.Density.Volumes.0.Density.Shape.factor._simp_1_6  #[propext]
+_private.Density.Volumes.0.Density.Shape.factor._simp_1_7  #[propext, Classical.choice, Quot.sound]
+_private.Density.Volumes.0.Density.Shape.factor._simp_1_8  #[propext]
+_private.Density.Volumes.0.Density.Shape.far_pair._simp_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Volumes.0.Density.Shape.far_pair._simp_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.Volumes.0.Density.Shape.score_rate._simp_1_1  #[propext]
+_private.Density.Volumes.0.Density.Shape.score_rate._simp_1_2  #[propext]
+_private.Density.Volumes.0.Density.Shape.score_rate._simp_1_3  #[propext]
+_private.Density.Volumes.0.Density.Shape.score_rate._simp_1_4  #[propext]
+_private.Density.Volumes.0.Density.Shape.score_rate._simp_1_5  #[propext]
+_private.Density.Volumes.0.Density.Shape.score_rate._simp_1_6  #[propext, Classical.choice, Quot.sound]
+_private.Density.Volumes.0.Density.Shape.score_rate._simp_1_7  #[propext]
+_private.Density.Walsh.0.Density.Design.order_range._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Walsh.0.Density.Design.order_range._proof_1_2  #[propext, Classical.choice, Quot.sound]
+_private.Density.Walsh.0.Density.Design.order_range._proof_1_3  #[propext, Classical.choice, Quot.sound]
+_private.Density.Walsh.0.Density.Design.unique_cross._proof_1_1  #[propext, Quot.sound]
+_private.Density.Walsh.0.Density.Design.unique_cross._proof_1_2  #[propext, Quot.sound]
+_private.Density.Witnesses.0.Density.Witness.covers._simp_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Witnesses.0.Density.Witness.gram._simp_1_2  #[propext]
+_private.Density.Witnesses.0.Density.Witness.radius_sq._proof_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.Witnesses.0.Density.Witness.unit_best._proof_1_1  #[propext, Quot.sound]
+Density.Config.Test.mk.congr_simp  #[]
+Density.Config.Test.mk.inj  #[]
+Density.Config.Test.mk.injEq  #[propext]
+Density.Config.Test.mk.sizeOf_spec  #[]
+Density.Grid.Bits.Clique.erase  #[propext, Classical.choice, Quot.sound]
+Density.Grid.Bits.bit_mask._simp_1  #[propext, Quot.sound]
+Density.Grid.Bits.compatible.eq_1  #[propext]
+Density.Grid.Bits.cover.eq_1  #[propext]
+Density.Grid.Bits.cover.eq_2  #[propext]
+Density.Grid.Bits.edge.eq_1  #[propext]
+Density.Grid.Bits.encode.eq_1  #[propext]
+Density.Grid.Bits.encode.eq_2  #[propext]
+Density.Grid.Bits.mask.eq_1  #[propext]
+Density.Grid.Bits.mask.eq_2  #[propext]
+Density.Grid.Bits.minus.eq_1  #[propext]
+Density.Grid.Bits.row.eq_1  #[propext]
+Density.Grid.Bits.rows.eq_1  #[propext]
+Density.Grid.Bits.verify.eq_1  #[propext]
+Density.Grid.Bits.verify.eq_2  #[propext]
+Density.Grid.Bits.verify.eq_3  #[propext]
+Density.IntPoly.Witness.mk.inj  #[]
+Density.IntPoly.Witness.mk.injEq  #[propext]
+Density.IntPoly.Witness.mk.sizeOf_spec  #[]
+_private.Density.Bridge.0.Density.Exact.Model.inner_le._proof_1_1  #[propext, Quot.sound]
+_private.Density.Bridge.0.Density.Exact.Model.inner_le._proof_1_2  #[propext, Quot.sound]
+_private.Density.CertifiedTest.0.Density.IntPoly.test.match_1.eq_1  #[]
+_private.Density.CertifiedTest.0.Density.IntPoly.test.match_1.eq_2  #[]
+_private.Density.Equality.0.Density.Equality.Full.mix._abel_1_1  #[propext, Classical.choice, Quot.sound]
+_private.Density.ExactPoly.0.Density.Exact.add.match_1.eq_1  #[]
+_private.Density.ExactPoly.0.Density.Exact.add.match_1.eq_2  #[]
+_private.Density.ExactPoly.0.Density.Exact.add.match_1.eq_3  #[]
+_private.Density.ExactPoly.0.Density.Exact.test.match_1.eq_1  #[]
+_private.Density.ExactPoly.0.Density.Exact.test.match_1.eq_2  #[]
+_private.Density.Grid.0.Density.Grid.Bits.cover_sound._proof_1_3  #[propext, Quot.sound]
+_private.Density.Grid.0.Density.Grid.Bits.verify_sound._proof_1_4  #[propext, Quot.sound]
+_private.Density.Grid.0.Density.Grid.reject.match_1.eq_1  #[]
+_private.Density.Grid.0.Density.Grid.reject.match_1.eq_2  #[]
+_private.Density.Grid.0.Density.Grid.reject.match_1.eq_3  #[]
+_private.Density.Grid.0.Density.Grid.reject.match_1.eq_4  #[]
+_private.Density.GridRows.0.Density.Grid.Bits.edge_eq._proof_1_1  #[propext, Quot.sound]
+_private.Density.GridRows.0.Density.Grid.Bits.edge_eq._proof_1_7  #[propext, Classical.choice, Quot.sound]
+_private.Density.IntegerPoly.0.Density.IntPoly.add.match_1.eq_1  #[]
+_private.Density.IntegerPoly.0.Density.IntPoly.add.match_1.eq_2  #[]
+_private.Density.IntegerPoly.0.Density.IntPoly.add.match_1.eq_3  #[]
+_private.Density.PlanarTests.0.Density.Grid.Case10.b0._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case10.b100._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case10.b120._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case10.b140._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case10.b160._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case10.b180._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case10.b20._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case10.b200._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case10.b220._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case10.b40._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case10.b60._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case10.b80._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case10.matrix.eq_1  #[]
+_private.Density.PlanarTests.0.Density.Grid.Case10.tree_check._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case10.vertex_check._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case11.b0._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case11.b100._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case11.b120._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case11.b140._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case11.b160._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case11.b180._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case11.b20._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case11.b40._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case11.b60._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case11.b80._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case11.matrix.eq_1  #[]
+_private.Density.PlanarTests.0.Density.Grid.Case11.tree_check._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case11.vertex_check._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case5.b0._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case5.b100._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case5.b120._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case5.b140._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case5.b160._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case5.b180._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case5.b20._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case5.b200._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case5.b40._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case5.b60._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case5.b80._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case5.matrix.eq_1  #[]
+_private.Density.PlanarTests.0.Density.Grid.Case5.tree_check._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case5.vertex_check._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case6.b0._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case6.b100._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case6.b120._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case6.b20._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case6.b40._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case6.b60._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case6.b80._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case6.matrix.eq_1  #[]
+_private.Density.PlanarTests.0.Density.Grid.Case6.tree_check._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case6.vertex_check._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case7.b0._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case7.b20._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case7.b40._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case7.b60._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case7.b80._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case7.matrix.eq_1  #[]
+_private.Density.PlanarTests.0.Density.Grid.Case7.tree_check._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case7.vertex_check._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case8.b0._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case8.b100._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case8.b20._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case8.b40._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case8.b60._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case8.b80._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case8.matrix.eq_1  #[]
+_private.Density.PlanarTests.0.Density.Grid.Case8.tree_check._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case8.vertex_check._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case9.b0._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case9.b100._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case9.b120._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case9.b140._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case9.b160._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case9.b20._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case9.b40._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case9.b60._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case9.b80._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case9.matrix.eq_1  #[]
+_private.Density.PlanarTests.0.Density.Grid.Case9.tree_check._proof_1  #[propext]
+_private.Density.PlanarTests.0.Density.Grid.Case9.vertex_check._proof_1  #[propext]
+_private.Density.Raising.0.Density.Zonal.Kernel.nonneg._simp_1_1  #[propext, Quot.sound]
+_private.Density.Raising.0.Density.Zonal.Kernel.nonneg._simp_1_2  #[propext, Quot.sound]
+Density.Grid.Bits.Tree.brecOn.eq  #[]
+Density.Grid.Bits.Tree.leaf.inj  #[]
+Density.Grid.Bits.Tree.leaf.injEq  #[propext]
+Density.Grid.Bits.Tree.leaf.sizeOf_spec  #[]
+Density.Grid.Bits.Tree.split.inj  #[]
+Density.Grid.Bits.Tree.split.injEq  #[propext]
+Density.Grid.Bits.Tree.split.sizeOf_spec  #[]
+Audited 1363 theorem declarations across 89 project modules.
+Of these, 703 are named non-internal declarations under Density.
+No axioms outside propext, Classical.choice and Quot.sound.
+'Density.Grid.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Density.Exact.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Density.PaperI.theorem_1_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Density.PaperIII.theorem_1_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+Density.PaperII.theorem_1 :
+  ((Density.disk 3).K = 6 ∧ (Density.disk 3).L = 6) ∧
+    ((Density.disk 4).K = 2 ∧ (Density.disk 4).L = 8) ∧
+      ∀ (d : ℕ) [inst : NeZero d], 5 ≤ d → (Density.disk d).K = 2 ∧ (Density.disk d).L = 2
+Density.PaperII.four_classification {P : Finset (Density.E 4)} {δ : ℝ} (h : Density.Closest P δ) (b : Density.Ball 4) :
+  (Density.balls 4).Best P b ↔ Density.Sharp.PairBall P δ b ∨ Density.PaperII.Cross P δ b
+Density.PaperIV.only_disks : Density.PaperIV.OnlyDisks
+Density.PaperIV.theorem_1_6 (d : ℕ) [NeZero d] :
+  sSup ((Density.disk d).volumes true) = Density.unitVol d / 2 ^ d * (Density.PaperIV.multipliers d).1 ∧
+    sSup ((Density.disk d).volumes false) = Density.unitVol d / 2 ^ d * (Density.PaperIV.multipliers d).2 ∧
+      (sSup ((Density.disk d).volumes true) ∈ (Density.disk d).volumes true ↔ d ≠ 2 ∧ d ≠ 3)
+Density.PaperV.proposition_5 {d : ℕ} [NeZero d] (hd : 2 ≤ d) :
+  IsGreatest (Density.PaperV.strictCounts d) (Density.uniformK d)
+Density.PaperV.exact_excess : Density.PaperV.ExactExcess
+Density.SecondOrder.Quantitative : Prop
+'Density.PaperII.theorem_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Density.PaperIV.only_disks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Density.PaperV.exact_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+Density.SecondOrder.sharp_upper : ∀ᶠ (d : ℕ) in Filter.atTop, ↑(Density.uniformL d) ≤ Density.SecondOrder.upper d
+Density.SecondOrder.corollary_bound (low : Bool) :
+  ∀ᶠ (d : ℕ) in Filter.atTop,
+    (↑d + 1) * (1 - (↑d + 1) * Density.Growth.decay ^ d) ≤ 2 ^ (d + 1) * Density.Growth.V d low / Density.unitVol d ∧
+      2 ^ (d + 1) * Density.Growth.V d low / Density.unitVol d ≤ Density.SecondOrder.upper d
+Density.PaperV.volume_asymptotics : Density.PaperV.VolumeAsymptotics
+Density.Growth.convex_asymptotics (low : Bool) :
+  Filter.Tendsto (fun d => sSup (Density.Growth.convexValues d low) / (↑d * Density.unitVol d / 2 ^ (d + 1)))
+    Filter.atTop (nhds 1)
+Density.Growth.improves_high {d : ℕ} [NeZero d] (hd : 4 ≤ d) :
+  ∃ C,
+    Convex ℝ C.carrier ∧
+      (interior C.carrier).Nonempty ∧
+        sSup ((Density.disk d).volumes true) < sSup (C.volumes true) ∧
+          (5 ≤ d → sSup ((Density.disk d).volumes false) < sSup (C.volumes false))
+'Density.SecondOrder.sharp_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Density.Design.lemma_10 {q t d : ℕ} (hq : 2 ≤ q) (ht : 2 ≤ t) (co : Density.Design.cop q t)
+  (hp : 0 < Density.Design.repeats d q t) : Density.Design.UnitCode (d + q ^ 2) d (Density.Design.alpha d q t)
+Density.Design.dimension_975 : 1000 ≤ Density.uniformK 975
+Density.SecondOrder.both_limits :
+  Filter.Tendsto (fun d => (↑(Density.uniformK d) - ↑d) / Real.log ↑d ^ 2) Filter.atTop (nhds 1) ∧
+    Filter.Tendsto (fun d => (↑(Density.uniformL d) - ↑d) / Real.log ↑d ^ 2) Filter.atTop (nhds 1)
+Density.SecondOrder.quantitative_of_prime_window (pr : Density.SecondOrder.PrimeWindow) :
+  Density.SecondOrder.Quantitative
+Density.PaperV.second_coefficient :
+  Filter.Tendsto
+    (fun d => (↑d ^ 2 * Density.PaperV.Emax d - ↑d * Density.SecondOrder.ell d) / Density.SecondOrder.ell d ^ 2)
+    Filter.atTop (nhds (3 / 2))
+Density.PaperV.convex_first_order :
+  Filter.Tendsto (fun d => Density.PaperV.Econv d / (Real.log ↑d / ↑d)) Filter.atTop (nhds 1)
+Density.PaperV.expansion_of_prime_window (pr : Density.SecondOrder.PrimeWindow) :
+  (fun d =>
+      Density.PaperV.Emax d - Density.SecondOrder.ell d / ↑d -
+        3 * Density.SecondOrder.ell d ^ 2 / (2 * ↑d ^ 2)) =O[Filter.atTop]
+    fun d => Density.SecondOrder.ell d ^ (3 / 2) * Real.log (Density.SecondOrder.ell d) / ↑d ^ 2
+'Density.SecondOrder.both_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Density.PaperV.second_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+Density.PaperI.theorem_1_4 (d : ℕ) [NeZero d] :
+  2 ≤ (Density.disk d).K ∧ (Density.disk d).K ≤ (Density.disk d).L ∧ (Density.disk d).L ≤ Density.cap d
+Density.PaperI.theorem_1_5 :
+  ((Density.disk 1).K = 2 ∧ (Density.disk 1).L = 2) ∧
+    ((Density.disk 2).K = 3 ∧ (Density.disk 2).L = 4) ∧
+      6 ≤ (Density.disk 3).K ∧ (Density.disk 3).K ≤ (Density.disk 3).L ∧ (Density.disk 3).L ≤ 113
+Density.Packing.all_bounds {d : ℕ} [NeZero d] (hd : 4 ≤ d) {P : Finset (Density.E d)} {δ R : ℝ}
+  (h : Density.Closest P δ) (c : Density.E d) (p : 0 < R) (hn : 2 ≤ Density.count P (Metric.closedBall c R)) :
+  Density.count P (Metric.closedBall c R) ≤
+    ⌊min (Density.Packing.V d (R / δ)) (min (Density.Packing.B d (R / δ)) (Density.Packing.U d (R / δ)))⌋₊
+Density.Packing.corollary_5 {d : ℕ} (hd : 4 ≤ d) {x : ℝ} (hx : 0 ≤ x) :
+  (Density.Packing.U d x < Density.Packing.V d x ↔ x < Density.Packing.TV d) ∧
+    (Density.Packing.U d x ≤ Density.Packing.V d x ↔ x ≤ Density.Packing.TV d) ∧
+      (Density.Packing.U d x < Density.Packing.B d x ↔ x < Density.Packing.TB d) ∧
+        (Density.Packing.U d x ≤ Density.Packing.B d x ↔ x ≤ Density.Packing.TB d) ∧
+          1 / (2 - √2) < Density.Packing.TB d ∧ Density.Packing.TB d < Density.Packing.TV d
+Density.Packing.common {x : ℝ} (hx : 1 / 2 ≤ x) :
+  (∀ (d : ℕ), 4 ≤ d → Density.Packing.U d x < Density.Packing.V d x ∧ Density.Packing.U d x < Density.Packing.B d x) ↔
+    x ≤ 1 + 1 / √2
+Density.PaperIII.theorem_1_4 {d : ℕ} [NeZero d] (C : Density.Shape d) (P : Finset (Density.E d)) (hp : 2 ≤ P.card) :
+  (∃ q, C.family.VolumeBest P q) ∧
+    (∀ (δ : ℝ),
+        Density.Closest P δ →
+          ∀ (q : Density.Copy d),
+            C.family.VolumeBest P q →
+              Metric.diam (C.region q) ≤ δ / (Density.rootTwo d - 1) ∧ C.family.n P q ≤ Density.cap d) ∧
+      2 ≤ C.K ∧ C.K ≤ C.L ∧ C.L ≤ Density.uniformL d ∧ Density.uniformL d ≤ Density.cap d
+Density.PaperIII.theorem_1_5 :
+  (Density.uniformK 2 = 3 ∧ Density.uniformL 2 = 4) ∧
+    ∀ (C : Density.Shape 2) (P : Finset (Density.E 2)),
+      2 ≤ P.card →
+        (∀ (q : Density.Copy 2), C.family.VolumeBest P q → C.family.n P q ≤ 4) ∧
+          ∃ q, C.family.VolumeBest P q ∧ C.family.n P q ≤ 3
+Density.PaperIV.theorem_1_4 {d : ℕ} [NeZero d] (C : Density.Shape d) :
+  sSup (C.volumes true) = C.a * ↑C.K / 2 ∧
+    sSup (C.volumes false) = C.a * ↑C.L / 2 ∧
+      sSup (C.volumes false) ∈ C.volumes false ∧
+        (sSup (C.volumes true) ∈ C.volumes true ↔ C.K = 2) ∧ IsLeast (C.volumes false) C.a
+Density.PaperIV.theorem_1_5 :
+  IsGreatest (Set.range fun C => sSup (C.volumes true)) (3 * Real.pi / 8) ∧
+    IsGreatest (Set.range fun C => sSup (C.volumes false)) (Real.pi / 2) ∧
+      Density.Plane.attainable true = Set.Ioo 0 (3 * Real.pi / 8) ∧
+        Density.Plane.attainable false = Set.Ioc 0 (Real.pi / 2) ∧
+          Density.PaperIV.OnlyDisks ∧
+            ∀ (C : Density.Shape 2) (low : Bool),
+              (sSup (C.volumes low) = if low = true then 3 * Real.pi / 8 else Real.pi / 2) ↔
+                ∃ c r, 0 < r ∧ C.carrier = Metric.closedBall c r
+Density.PaperIV.proposition_3_1 (C : Density.Shape 2) {P : Finset (Density.E 2)} {δ : ℝ} {q : Density.Copy 2}
+  (h : Density.Closest P δ) (best : C.family.Best P q) (eq : C.W δ q = Real.pi / 2) :
+  ∃ c r,
+    0 < r ∧
+      2 * r ^ 2 = δ ^ 2 ∧
+        C.region q = Metric.closedBall c r ∧
+          (Density.hits P (C.region q)).card = 4 ∧
+            ∃ v,
+              (∀ (i : Fin 2), ‖v i‖ = r) ∧
+                (∀ (i j : Fin 2), i ≠ j → inner ℝ (v i) (v j) = 0) ∧
+                  ∀ (z : Density.E 2), z ∈ Density.hits P (C.region q) ↔ ∃ i, z = c + v i ∨ z = c - v i
+Density.PaperIV.square_converse {P : Finset (Density.E 2)} {δ r : ℝ} {c : Density.E 2} (h : Density.Closest P δ)
+  (card : P.card = 4) (rp : 0 < r) (sq : 2 * r ^ 2 = δ ^ 2) (pts : ∀ z ∈ P, dist z c = r ∧ c + c - z ∈ P) :
+  ∃ q,
+    (Density.disk 2).region q = Metric.closedBall c r ∧
+      (Density.disk 2).family.Best P q ∧ (Density.disk 2).W δ q = Real.pi / 2
+Density.Prism.proposition_5_1 :
+  ∃ C,
+    Convex ℝ C.carrier ∧
+      (interior C.carrier).Nonempty ∧
+        ∀ (low : Bool),
+          sSup ((Density.disk 3).volumes low) = Real.pi / 2 ∧
+            Real.pi / 2 < 9 * Real.pi / 16 ∧ 9 * Real.pi / 16 < sSup (C.volumes low)
+Density.PaperIV.lemma_5_2 {d : ℕ} [NeZero d] (P : Finset (Density.E d)) (hm : 2 ≤ P.card)
+  (norm : ∀ x ∈ P, ‖x‖ ^ 2 < 1 / 2) (sep : ∀ x ∈ P, ∀ y ∈ P, x ≠ y → dist x y = 1) :
+  ∃ C,
+    C.carrier = Density.Growth.hull P ∧
+      Convex ℝ C.carrier ∧
+        (interior C.carrier).Nonempty ∧
+          Metric.diam C.carrier = 1 ∧
+            P.card ≤ C.K ∧ ↑P.card / 2 * MeasureTheory.volume.real (Density.Growth.core P) ≤ sSup (C.volumes true)
+Density.PaperIV.theorem_5_3 {d : ℕ} [NeZero d] (hd : 3 ≤ d) :
+  ∃ C,
+    Convex ℝ C.carrier ∧
+      (interior C.carrier).Nonempty ∧
+        sSup ((Density.disk d).volumes true) < sSup (C.volumes true) ∧
+          (d ≠ 4 → sSup ((Density.disk d).volumes false) < sSup (C.volumes false))
+Density.PaperV.lemma_7 {d : ℕ} (hd : 2 ≤ d) {ι : Type} [Fintype ι] (v : ι → Density.E (d + 1))
+  (u : ∀ (i : ι), ‖v i‖ = 1) {h : ℝ} (ph : 0 ≤ h) (hh : h < 1) :
+  ∃ z, ‖z‖ = 1 ∧ ↑(Fintype.card ι) / (2 * ↑d) * √(1 - h ^ 2) ^ d ≤ ↑{i | h ≤ inner ℝ z (v i)}.card
+Density.Design.proposition_11 (k : ℕ → ℕ) (grow : Filter.Tendsto k Filter.atTop Filter.atTop)
+  (slow : Filter.Tendsto (fun d => ↑(k d) / ↑d) Filter.atTop (nhds 0)) :
+  Filter.Tendsto (fun d => ↑d * (Density.Design.rho d (d + k d) - 1) / √↑(k d)) Filter.atTop (nhds 1)
+Density.PaperV.corollary_2 :
+  ∀ᶠ (d : ℕ) in Filter.atTop,
+    (↑d + 1) * (1 - (↑d + 1) * Density.Growth.decay ^ d) ≤ 2 ^ (d + 1) * Density.Growth.V d true / Density.unitVol d ∧
+      2 ^ (d + 1) * Density.Growth.V d true / Density.unitVol d ≤
+          2 ^ (d + 1) * Density.Growth.V d false / Density.unitVol d ∧
+        2 ^ (d + 1) * Density.Growth.V d false / Density.unitVol d ≤ Density.SecondOrder.upper d
+def Density.SecondOrder.Gap12 : Prop :=
+∃ γ,
+  0 ≤ γ ∧
+    γ < 21 / 25 ∧
+      ∀ᶠ (p : ℕ) in Filter.atTop,
+        Nat.Prime p →
+          ∀ (q : ℕ), Nat.Prime q → p < q → (∀ (r : ℕ), Nat.Prime r → p < r → q ≤ r) → ↑q - ↑p ≤ γ * √↑p * Real.log ↑p
+Density.PaperV.theorem_1 (gap : Density.SecondOrder.Gap12) :
+  (∀ᶠ (d : ℕ) in Filter.atTop,
+      Density.SecondOrder.lower d ≤ ↑(Density.uniformK d) ∧
+        Density.uniformK d ≤ Density.uniformL d ∧ ↑(Density.uniformL d) ≤ Density.SecondOrder.upper d) ∧
+    Filter.Tendsto (fun d => (↑(Density.uniformK d) - ↑d) / Real.log ↑d ^ 2) Filter.atTop (nhds 1) ∧
+      Filter.Tendsto (fun d => (↑(Density.uniformL d) - ↑d) / Real.log ↑d ^ 2) Filter.atTop (nhds 1)
+Density.PaperV.theorem_3 (gap : Density.SecondOrder.Gap12) :
+  Density.PaperV.ExactExcess ∧
+    Filter.Tendsto (fun d => Density.PaperV.Emax d / (Real.log ↑d / ↑d)) Filter.atTop (nhds 1) ∧
+      Filter.Tendsto (fun d => Density.PaperV.Econv d / (Real.log ↑d / ↑d)) Filter.atTop (nhds 1) ∧
+        (fun d =>
+            Density.PaperV.Emax d - Density.SecondOrder.ell d / ↑d -
+              3 * Density.SecondOrder.ell d ^ 2 / (2 * ↑d ^ 2)) =O[Filter.atTop]
+          fun d => Density.SecondOrder.ell d ^ (3 / 2) * Real.log (Density.SecondOrder.ell d) / ↑d ^ 2
+'Density.PaperV.theorem_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Density.PaperV.theorem_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Density.Design.proposition_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Density.Prism.sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+Density.PaperIV.disk_iff (C : Density.Shape 2) (low : Bool) :
+  (sSup (C.volumes low) = if low = true then 3 * Real.pi / 8 else Real.pi / 2) ↔
+    ∃ c r, 0 < r ∧ C.carrier = Metric.closedBall c r
+Density.PaperV.proposition_5_rho {d : ℕ} [NeZero d] (hd : 2 ≤ d) :
+  IsGreatest {m | 3 ≤ m ∧ Density.Design.rho d m < Density.threshold d m} (Density.uniformK d)
+Density.PaperV.tie_threshold {d : ℕ} [NeZero d] (hd : 2 ≤ d) (gap : Density.uniformK d < Density.uniformL d) :
+  Density.Design.rho d (Density.uniformL d) = Density.threshold d (Density.uniformL d)
+Density.PaperV.uniform_expansion :
+  ∀ᶠ (d : ℕ) in Filter.atTop,
+    |↑d ^ 2 * Density.PaperV.Emax d - ↑d * Density.SecondOrder.ell d - Density.SecondOrder.ell d ^ 2 / 2 -
+          (↑(Density.uniformL d) - ↑d)| ≤
+      4
+'Density.PaperV.corollary_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Density.Design.dimension_975' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Density.PaperV.convex_first_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+5, 24, true
+6, 16, true
+7, 12, true
+8, 12, true
+9, 14, true
+10, 16, true
+11, 14, true
+d=4, 39 cells OK
+d=5, 46 cells OK
+d=6, 32 cells OK
+d=7, 28 cells OK
+d=8, 25 cells OK
+d=9, 22 cells OK
+d=10, 21 cells OK
+d=11, 21 cells OK
+d=4, 39 cells and radius OK
+d=5, 46 cells and radius OK
+d=6, 32 cells and radius OK
+d=7, 28 cells and radius OK
+d=8, 25 cells and radius OK
+d=9, 22 cells and radius OK
+d=10, 21 cells and radius OK
+d=11, 21 cells and radius OK
+'table_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Density.PaperII.four_classification {P : Finset (E 4)} {δ : ℝ} (h : Closest P δ) (b : Ball 4) :
+  (balls 4).Best P b ↔ Sharp.PairBall P δ b ∨ PaperII.Cross P δ b
+Density.PaperIV.disk_iff (C : Shape 2) (low : Bool) :
+  (sSup (C.volumes low) = if low = true then 3 * Real.pi / 8 else Real.pi / 2) ↔
+    ∃ c r, 0 < r ∧ C.carrier = Metric.closedBall c r
+Density.PaperV.proposition_5_rho {d : ℕ} [NeZero d] (hd : 2 ≤ d) :
+  IsGreatest {m | 3 ≤ m ∧ Design.rho d m < threshold d m} (uniformK d)
+Density.SecondOrder.both_limits :
+  Filter.Tendsto (fun d => (↑(uniformK d) - ↑d) / Real.log ↑d ^ 2) Filter.atTop (nhds 1) ∧
+    Filter.Tendsto (fun d => (↑(uniformL d) - ↑d) / Real.log ↑d ^ 2) Filter.atTop (nhds 1)
+Density.PaperV.uniform_expansion :
+  ∀ᶠ (d : ℕ) in Filter.atTop,
+    |↑d ^ 2 * PaperV.Emax d - ↑d * SecondOrder.ell d - SecondOrder.ell d ^ 2 / 2 - (↑(uniformL d) - ↑d)| ≤ 4
+def Density.SecondOrder.Gap12 : Prop :=
+∃ γ,
+  0 ≤ γ ∧
+    γ < 21 / 25 ∧
+      ∀ᶠ (p : ℕ) in Filter.atTop,
+        Nat.Prime p →
+          ∀ (q : ℕ), Nat.Prime q → p < q → (∀ (r : ℕ), Nat.Prime r → p < r → q ≤ r) → ↑q - ↑p ≤ γ * √↑p * Real.log ↑p
+Density.PaperV.theorem_1 (gap : SecondOrder.Gap12) :
+  (∀ᶠ (d : ℕ) in Filter.atTop,
+      SecondOrder.lower d ≤ ↑(uniformK d) ∧ uniformK d ≤ uniformL d ∧ ↑(uniformL d) ≤ SecondOrder.upper d) ∧
+    Filter.Tendsto (fun d => (↑(uniformK d) - ↑d) / Real.log ↑d ^ 2) Filter.atTop (nhds 1) ∧
+      Filter.Tendsto (fun d => (↑(uniformL d) - ↑d) / Real.log ↑d ^ 2) Filter.atTop (nhds 1)
+Density.PaperV.theorem_3 (gap : SecondOrder.Gap12) :
+  PaperV.ExactExcess ∧
+    Filter.Tendsto (fun d => PaperV.Emax d / (Real.log ↑d / ↑d)) Filter.atTop (nhds 1) ∧
+      Filter.Tendsto (fun d => PaperV.Econv d / (Real.log ↑d / ↑d)) Filter.atTop (nhds 1) ∧
+        (fun d => PaperV.Emax d - SecondOrder.ell d / ↑d - 3 * SecondOrder.ell d ^ 2 / (2 * ↑d ^ 2)) =O[Filter.atTop]
+          fun d => SecondOrder.ell d ^ (3 / 2) * Real.log (SecondOrder.ell d) / ↑d ^ 2
+'Density.PaperII.theorem_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Density.SecondOrder.both_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Density.Balls.exists_best {d : ℕ} {P : Finset (E d)} (hp : 2 ≤ P.card) : ∃ b, (balls d).Best P b
+Density.Balls.min_enclosing {d : ℕ} (S : Finset (E d)) (hs : 2 ≤ S.card) (hf : ∃ b, ↑S ⊆ Metric.closedBall b.c b.r) :
+  ∃ b, ↑S ⊆ Metric.closedBall b.c b.r ∧ ∀ (t : Ball d), ↑S ⊆ Metric.closedBall t.c t.r → b.r ≤ t.r
+Density.Balls.minimal {d : ℕ} {P : Finset (E d)} (hd : 0 < d) {b t : Ball d} (hb : (balls d).Best P b)
+  (ht : hits P (Metric.closedBall b.c b.r) ⊆ hits P (Metric.closedBall t.c t.r)) : b.r ≤ t.r
+Classical.choice.{u} {α : Sort u} : Nonempty α → α
+Density.Config.realization {m d : ℕ} [NeZero d] (hm : 3 ≤ m) {x : Config.X m d} (s : Config.Strict (threshold d m) x)
+  {U : Set (Config.X m d)} (hu : U ∈ nhds x) :
+  ∃ y ∈ U,
+    Config.Strict (threshold d m) y ∧
+      ∀ᶠ (ε : ℝ) in nhdsWithin 0 (Set.Ioi 0),
+        ∀ (hp : 0 < ε) (q : Copy d),
+          (Config.thick y hm ε hp).family.Best (Config.points y) q →
+            hits (Config.points y) ((Config.thick y hm ε hp).region q) = Config.points y
+Density.Design.blocks {I K : Type} [Fintype I] [Fintype K] {t d : ℕ} (ht : 2 ≤ t)
+  (dim : Fintype.card I = d + Fintype.card K) (tag : I → Fin t) (w : I → K → ℝ) (c : Fin t → K → EuclideanSpace ℝ I)
+  (coord : ∀ (a : Fin t) (k : K) (i : I), (c a k).ofLp i = if tag i = a then w i k else 0)
+  (orth :
+    ∀ (a : Fin t) (k : K) (b : Fin t) (l : K), inner ℝ (c a k) (c b l) = if a = b then if k = l then 1 else 0 else 0) :
+  ∃ x,
+    ∀ (i j : I),
+      inner ℝ (x i) (x j) = (if i = j then 1 else 0) + (if tag i = tag j then 0 else -1 / (↑t - 1)) * ∑ k, w i k * w j k
+Density.Design.dimension_975 : 1000 ≤ uniformK 975
+Density.Design.lemma_10 {q t d : ℕ} (hq : 2 ≤ q) (ht : 2 ≤ t) (co : Design.cop q t) (hp : 0 < Design.repeats d q t) :
+  Design.UnitCode (d + q ^ 2) d (Design.alpha d q t)
+Density.Design.minimum {d m : ℕ} [NeZero d] (hm : 2 ≤ m) : IsLeast (Design.widths d m) (Design.rho d m)
+Density.Design.proposition_11 (k : ℕ → ℕ) (grow : Filter.Tendsto k Filter.atTop Filter.atTop)
+  (slow : Filter.Tendsto (fun d => ↑(k d) / ↑d) Filter.atTop (nhds 0)) :
+  Filter.Tendsto (fun d => ↑d * (Design.rho d (d + k d) - 1) / √↑(k d)) Filter.atTop (nhds 1)
+Density.Design.rho (d m : ℕ) : ℝ
+Density.Design.signs (n : ℕ) :
+  ∃ J x H,
+    Fintype.card J = 2 ^ n ∧ (∀ (i j : J), |H i j| = 1) ∧ ∀ (k l : J), ∑ i, H i k * H i l = if k = l then 2 ^ n else 0
+Density.Equality.ball_of_full {d : ℕ} [NeZero d] {D : ℝ} {A : Set (E d)} (h : Equality.Full D A) (K : IsCompact A)
+  (ne : A.Nonempty) : ∃ p, A = Metric.closedBall p (D / 2)
+Density.Exact.cell_sound {d : ℕ} {ι : Type} [Fintype ι] {R : ℝ} {x : ι → E d} (H : Exact.Model R x) {a b : ℚ}
+  {w : Option (ℕ × ℕ)} (ok : Exact.cell d a b w = true) (lo : ↑a ≤ R) (hi : R ≤ ↑b) : False
+Density.Exact.column_sound {d : ℕ} {ι : Type} [Fintype ι] {R : ℝ} {x : ι → E d} (H : Exact.Model R x)
+  {xs : List Exact.Row} {a : ℚ} (ok : Exact.column d a xs = true) (lo : ↑a ≤ R) (hi : R < 3) : False
+Density.Exact.positive (d k : ℕ) : Zonal.Kernel d (Exact.ev (Exact.zonal d k))
+Density.Exact.rejected {d : ℕ} {ι : Type} [Fintype ι] {R : ℝ} {x : ι → E d} (H : Exact.Model R x) (hd : 4 ≤ d)
+  (ok : Exact.checked d = true) (rad : Exact.radiusCheck d = true) : False
+Density.Exact.verified : ((List.range' 4 8).all fun d => Exact.checked d && Exact.radiusCheck d) = true
+Density.Family.Best {d : ℕ} {ι : Type} (F : Family d ι) (P : Finset (E d)) (i : ι) : Prop
+Density.Family.VolumeBest {d : ℕ} {ι : Type} (F : Family d ι) (P : Finset (E d)) (i : ι) : Prop
+Density.Frame.finite_bound {m d : ℕ} (x : Fin m → E d) (hm : d + 3 ≤ m) {D : ℝ} (hd : 1 ≤ D)
+  (sep : ∀ (i j : Fin m), i ≠ j → 1 ≤ dist (x i) (x j) ∧ dist (x i) (x j) ≤ D) :
+  ∃ s, 2 ≤ s ∧ ↑m ≤ ↑d + s ^ 2 - 1 ∧ Frame.f s ≤ ↑m * Real.log D
+Density.Frame.frame_bound {n m : ℕ} (v : Fin m → E n) (s : ℝ) (hs : 2 ≤ s) (hn : ↑n = s ^ 2 - 2)
+  (tr : ∑ i, ‖v i‖ ^ 2 = ↑n) (row : ∀ (i : Fin m), ∑ j, inner ℝ (v i) (v j) ^ 2 = ‖v i‖ ^ 2) :
+  Frame.f s * ∑ i, ∑ j, |inner ℝ (v i) (v j)| ≤ ↑m * ↑n
+Density.Frame.kernel_four (n : ℕ) : Zonal.Kernel n fun t => ↑n ^ 2 * (↑n + 2) * (↑n + 4) * Frame.fourth (↑n) t
+Density.Grid.cheap_sound {α : Type} {edge : Grid.Cell → Grid.Cell → Bool} {f : α → Grid.Cell} {k : ℕ}
+  {l : List Grid.Cell} (hc : Grid.cheap edge k l = true) (S : Finset α) (mem : ∀ x ∈ S, f x ∈ l)
+  (adj : ∀ x ∈ S, ∀ y ∈ S, x ≠ y → edge (f x) (f y) = true) : S.card ≤ k
+Density.Grid.exclude (tests : Grid.Tests) (S : Finset (E 2)) (lo : 5 ≤ S.card) (hi : S.card ≤ 11)
+  (h : ∀ a ∈ S, ∀ b ∈ S, ∀ x ∈ S, ∀ y ∈ S, x ≠ y → 2 * dist a b ^ 2 ≤ ↑S.card * dist x y ^ 2) : False
+Density.Grid.ok_of_dist {x y : E 2} {a b : Grid.Cell} {r s : ℤ} {m n : ℕ} (hx : Grid.Fits x a r) (hy : Grid.Fits y b s)
+  (hi : dist x y ^ 2 ≤ (2 * ↑n) ^ 2) (lo : 2 * (2 * ↑n) ^ 2 ≤ ↑m * dist x y ^ 2) : Grid.ok m n (r + s) a b = true
+Density.Grid.reject_sound {α : Type} {edge : Grid.Cell → Grid.Cell → Bool} {f : α → Grid.Cell} {fuel k : ℕ}
+  {l : List Grid.Cell} (hc : Grid.reject edge fuel k l = true) (S : Finset α) (mem : ∀ x ∈ S, f x ∈ l)
+  (adj : ∀ x ∈ S, ∀ y ∈ S, x ≠ y → edge (f x) (f y) = true) : S.card < k
+Density.Grid.verified : Grid.Tests
+Density.Grid.Bits.verify_sound {α : Type} {f : α → ℕ} {rs : List ℕ} {t : Grid.Bits.Tree} {k s : ℕ}
+  (h : Grid.Bits.verify rs t k s = true) (S : Finset α) (mem : ∀ x ∈ S, s.testBit (f x) = true)
+  (adj : Grid.Bits.Clique rs f S) : S.card < k
+Density.IntPoly.impossible {ι : Type} [Fintype ι] {d k e : ℕ} {s N : ℚ} {w : IntPoly.Witness}
+  (h : IntPoly.valid d k e s N w = true) (v : ι → E d) (u : ∀ (i : ι), ‖v i‖ = 1)
+  (off : ∀ (i j : ι), i ≠ j → inner ℝ (v i) (v j) ≤ ↑s) (need : ↑N ≤ ↑(Fintype.card ι)) (pos : 0 < Fintype.card ι) :
+  False
+Density.Exact.verified : ((List.range' 4 8).all fun d => Exact.checked d && Exact.radiusCheck d) = true
+Density.Growth.centered_exact {d : ℕ} {ι : Type} [Fintype ι] [Nonempty ι] (v : ι → E d)
+  (sep : ∀ (i j : ι), i ≠ j → dist (v i) (v j) = 1) :
+  ∃ c, ∀ (i : ι), 2 * ↑(Fintype.card ι) * ‖v i - c‖ ^ 2 = ↑(Fintype.card ι) - 1
+Density.Growth.convex_asymptotics (low : Bool) :
+  Filter.Tendsto (fun d => sSup (Growth.convexValues d low) / (↑d * unitVol d / 2 ^ (d + 1))) Filter.atTop (nhds 1)
+Density.Growth.convex_growth (d : ℕ) [NeZero d] :
+  ∃ C,
+    Convex ℝ C.carrier ∧
+      (interior C.carrier).Nonempty ∧
+        ∀ (low : Bool), unitVol d / 2 ^ d * (1 - (↑d + 1) * Growth.decay ^ d) * (↑d + 1) / 2 ≤ sSup (C.volumes low)
+Density.Growth.decay : ℝ
+Density.Growth.sandwich (d : ℕ) [NeZero d] (low : Bool) :
+  unitVol d / 2 ^ d * (1 - (↑d + 1) * Growth.decay ^ d) * (↑d + 1) / 2 ≤ Growth.V d low ∧
+    Growth.V d low ≤ unitVol d * ↑(uniformL d) / 2 ^ (d + 1)
+Density.Growth.volume_order {d : ℕ} [NeZero d] : Growth.V d true ≤ Growth.V d false
+Density.MatrixBound.distance_matrix {m d : ℕ} (x : Fin m → E d) {D : ℝ}
+  (sep : ∀ (i j : Fin m), i ≠ j → 1 ≤ dist (x i) (x j) ∧ dist (x i) (x j) ≤ D)
+  (small : (↑d + 1) * MatrixBound.eps D ^ 2 < 1) :
+  ↑m ≤ ↑d + 1 + ↑d * (↑d + 1) * MatrixBound.eps D ^ 2 / (1 - (↑d + 1) * MatrixBound.eps D ^ 2)
+Density.MatrixBound.fourth {m n : ℕ} (x : Fin m → E n) (unit : ∀ (i : Fin m), ‖x i‖ = 1) :
+  ↑m ^ 2 ≤ MatrixBound.B n * ∑ i, ∑ j, inner ℝ (x i) (x j) ^ 4
+Density.MatrixBound.one_sided {m n : ℕ} (x : Fin m → E n) (unit : ∀ (i : Fin m), ‖x i‖ = 1) {t : ℝ} (ht : 0 ≤ t)
+  (off : ∀ (i j : Fin m), i ≠ j → inner ℝ (x i) (x j) ≤ t) (small : MatrixBound.B n * t ^ 3 * (1 + t) ≤ 1 / 2) :
+  ↑m ≤ 4 * MatrixBound.B n
+Density.MatrixBound.power_sum {m n : ℕ} (x : Fin m → E n) (k : ℕ) (c : Fin m → ℝ) :
+  0 ≤ ∑ i, ∑ j, c i * c j * inner ℝ (x i) (x j) ^ k
+Density.MatrixBound.trace_bound {m d : ℕ} (x : Fin m → E d) (c : ℝ) :
+  ↑m ^ 2 ≤ (↑d + 1) * ∑ i, ∑ j, (1 - c * dist (x i) (x j) ^ 2) ^ 2
+Density.Packing.all_bounds {d : ℕ} [NeZero d] (hd : 4 ≤ d) {P : Finset (E d)} {δ R : ℝ} (h : Closest P δ) (c : E d)
+  (p : 0 < R) (hn : 2 ≤ count P (Metric.closedBall c R)) :
+  count P (Metric.closedBall c R) ≤ ⌊min (Packing.V d (R / δ)) (min (Packing.B d (R / δ)) (Packing.U d (R / δ)))⌋₊
+Density.Packing.blichfeldt {d : ℕ} {ι : Type} [Fintype ι] (x : ι → E d) {R : ℝ} (p : 0 < R)
+  (inside : ∀ (i : ι), ‖x i‖ ≤ R) (sep : ∀ (i j : ι), i ≠ j → 1 ≤ dist (x i) (x j)) : ↑(Fintype.card ι) ≤ Packing.B d R
+Density.Packing.common {x : ℝ} (hx : 1 / 2 ≤ x) :
+  (∀ (d : ℕ), 4 ≤ d → Packing.U d x < Packing.V d x ∧ Packing.U d x < Packing.B d x) ↔ x ≤ 1 + 1 / √2
+Density.Packing.corollary_5 {d : ℕ} (hd : 4 ≤ d) {x : ℝ} (hx : 0 ≤ x) :
+  (Packing.U d x < Packing.V d x ↔ x < Packing.TV d) ∧
+    (Packing.U d x ≤ Packing.V d x ↔ x ≤ Packing.TV d) ∧
+      (Packing.U d x < Packing.B d x ↔ x < Packing.TB d) ∧
+        (Packing.U d x ≤ Packing.B d x ↔ x ≤ Packing.TB d) ∧ 1 / (2 - √2) < Packing.TB d ∧ Packing.TB d < Packing.TV d
+Density.Packing.threshold_limit : Filter.Tendsto Packing.TB Filter.atTop (nhds (1 / (2 - √2)))
+Density.PaperI.attainment_and_radius {d : ℕ} [NeZero d] (P : Finset (E d)) (hp : 2 ≤ P.card) :
+  (∃ b, (balls d).VolumeBest P b) ∧
+    ∀ (δ : ℝ),
+      Closest P δ → ∀ (b : Ball d), (balls d).VolumeBest P b → b.r ≤ δ / (2 * (rootTwo d - 1)) ∧ (balls d).n P b ≤ cap d
+Density.PaperI.theorem_1_4 (d : ℕ) [NeZero d] : 2 ≤ (disk d).K ∧ (disk d).K ≤ (disk d).L ∧ (disk d).L ≤ cap d
+Density.PaperI.theorem_1_5 :
+  ((disk 1).K = 2 ∧ (disk 1).L = 2) ∧
+    ((disk 2).K = 3 ∧ (disk 2).L = 4) ∧ 6 ≤ (disk 3).K ∧ (disk 3).K ≤ (disk 3).L ∧ (disk 3).L ≤ 113
+Density.PaperII.classification {d : ℕ} (hd : 5 ≤ d) {P : Finset (E d)} {δ : ℝ} (h : Closest P δ) (b : Ball d) :
+  (balls d).Best P b ↔ Sharp.PairBall P δ b
+Density.PaperII.closest_pair {d : ℕ} (hd : 4 ≤ d) {P : Finset (E d)} {δ : ℝ} (h : Closest P δ) {b : Ball d}
+  (pair : Sharp.PairBall P δ b) : (balls d).Best P b
+Density.PaperII.counts_of_estimates (three : PaperII.ThreeUpper) (large : ∀ (d : ℕ), 4 ≤ d → Sharp.LargeCase d) :
+  ((disk 3).K = 6 ∧ (disk 3).L = 6) ∧
+    ((disk 4).K = 2 ∧ (disk 4).L = 8) ∧ ∀ (d : ℕ) [inst : NeZero d], 5 ≤ d → (disk d).K = 2 ∧ (disk d).L = 2
+Density.PaperII.density {d : ℕ} [NeZero d] (hd : 4 ≤ d) {P : Finset (E d)} {δ : ℝ} (h : Closest P δ) {b : Ball d}
+  (hb : (balls d).Best P b) :
+  ↑((balls d).n P b) / MeasureTheory.volume.real (Metric.closedBall b.c b.r) = 2 ^ (d + 1) / (unitVol d * δ ^ d)
+Density.PaperII.four_classification {P : Finset (E 4)} {δ : ℝ} (h : Closest P δ) (b : Ball 4) :
+  (balls 4).Best P b ↔ Sharp.PairBall P δ b ∨ PaperII.Cross P δ b
+Density.PaperII.four_rigidity : PaperII.FourRigidity
+Density.PaperII.large (d : ℕ) (hd : 4 ≤ d) : Sharp.LargeCase d
+Density.PaperII.theorem_1 :
+  ((disk 3).K = 6 ∧ (disk 3).L = 6) ∧
+    ((disk 4).K = 2 ∧ (disk 4).L = 8) ∧ ∀ (d : ℕ) [inst : NeZero d], 5 ≤ d → (disk d).K = 2 ∧ (disk d).L = 2
+Density.PaperII.three_upper : PaperII.ThreeUpper
+Density.PaperIII.line : uniformK 1 = 2 ∧ uniformL 1 = 2
+Density.PaperIII.lower (d : ℕ) [NeZero d] : d + 1 ≤ uniformK d ∧ d + 1 ≤ uniformL d
+Density.PaperIII.theorem_1_4 {d : ℕ} [NeZero d] (C : Shape d) (P : Finset (E d)) (hp : 2 ≤ P.card) :
+  (∃ q, C.family.VolumeBest P q) ∧
+    (∀ (δ : ℝ),
+        Closest P δ →
+          ∀ (q : Copy d),
+            C.family.VolumeBest P q → Metric.diam (C.region q) ≤ δ / (rootTwo d - 1) ∧ C.family.n P q ≤ cap d) ∧
+      2 ≤ C.K ∧ C.K ≤ C.L ∧ C.L ≤ uniformL d ∧ uniformL d ≤ cap d
+Density.PaperIII.theorem_1_5 :
+  (uniformK 2 = 3 ∧ uniformL 2 = 4) ∧
+    ∀ (C : Shape 2) (P : Finset (E 2)),
+      2 ≤ P.card →
+        (∀ (q : Copy 2), C.family.VolumeBest P q → C.family.n P q ≤ 4) ∧
+          ∃ q, C.family.VolumeBest P q ∧ C.family.n P q ≤ 3
+Density.PaperIV.disk_iff (C : Shape 2) (low : Bool) :
+  (sSup (C.volumes low) = if low = true then 3 * Real.pi / 8 else Real.pi / 2) ↔
+    ∃ c r, 0 < r ∧ C.carrier = Metric.closedBall c r
+Density.PaperIV.lemma_5_2 {d : ℕ} [NeZero d] (P : Finset (E d)) (hm : 2 ≤ P.card) (norm : ∀ x ∈ P, ‖x‖ ^ 2 < 1 / 2)
+  (sep : ∀ x ∈ P, ∀ y ∈ P, x ≠ y → dist x y = 1) :
+  ∃ C,
+    C.carrier = Growth.hull P ∧
+      Convex ℝ C.carrier ∧
+        (interior C.carrier).Nonempty ∧
+          Metric.diam C.carrier = 1 ∧
+            P.card ≤ C.K ∧ ↑P.card / 2 * MeasureTheory.volume.real (Growth.core P) ≤ sSup (C.volumes true)
+Density.PaperIV.proposition_3_1 (C : Shape 2) {P : Finset (E 2)} {δ : ℝ} {q : Copy 2} (h : Closest P δ)
+  (best : C.family.Best P q) (eq : C.W δ q = Real.pi / 2) :
+  ∃ c r,
+    0 < r ∧
+      2 * r ^ 2 = δ ^ 2 ∧
+        C.region q = Metric.closedBall c r ∧
+          (hits P (C.region q)).card = 4 ∧
+            ∃ v,
+              (∀ (i : Fin 2), ‖v i‖ = r) ∧
+                (∀ (i j : Fin 2), i ≠ j → inner ℝ (v i) (v j) = 0) ∧
+                  ∀ (z : E 2), z ∈ hits P (C.region q) ↔ ∃ i, z = c + v i ∨ z = c - v i
+Density.PaperIV.square_converse {P : Finset (E 2)} {δ r : ℝ} {c : E 2} (h : Closest P δ) (card : P.card = 4)
+  (rp : 0 < r) (sq : 2 * r ^ 2 = δ ^ 2) (pts : ∀ z ∈ P, dist z c = r ∧ c + c - z ∈ P) :
+  ∃ q, (disk 2).region q = Metric.closedBall c r ∧ (disk 2).family.Best P q ∧ (disk 2).W δ q = Real.pi / 2
+Density.PaperIV.theorem_1_4 {d : ℕ} [NeZero d] (C : Shape d) :
+  sSup (C.volumes true) = C.a * ↑C.K / 2 ∧
+    sSup (C.volumes false) = C.a * ↑C.L / 2 ∧
+      sSup (C.volumes false) ∈ C.volumes false ∧
+        (sSup (C.volumes true) ∈ C.volumes true ↔ C.K = 2) ∧ IsLeast (C.volumes false) C.a
+Density.PaperIV.theorem_1_5 :
+  IsGreatest (Set.range fun C => sSup (C.volumes true)) (3 * Real.pi / 8) ∧
+    IsGreatest (Set.range fun C => sSup (C.volumes false)) (Real.pi / 2) ∧
+      Plane.attainable true = Set.Ioo 0 (3 * Real.pi / 8) ∧
+        Plane.attainable false = Set.Ioc 0 (Real.pi / 2) ∧
+          PaperIV.OnlyDisks ∧
+            ∀ (C : Shape 2) (low : Bool),
+              (sSup (C.volumes low) = if low = true then 3 * Real.pi / 8 else Real.pi / 2) ↔
+                ∃ c r, 0 < r ∧ C.carrier = Metric.closedBall c r
+Density.PaperIV.theorem_1_6 (d : ℕ) [NeZero d] :
+  sSup ((disk d).volumes true) = unitVol d / 2 ^ d * (PaperIV.multipliers d).1 ∧
+    sSup ((disk d).volumes false) = unitVol d / 2 ^ d * (PaperIV.multipliers d).2 ∧
+      (sSup ((disk d).volumes true) ∈ (disk d).volumes true ↔ d ≠ 2 ∧ d ≠ 3)
+Density.PaperIV.theorem_5_3 {d : ℕ} [NeZero d] (hd : 3 ≤ d) :
+  ∃ C,
+    Convex ℝ C.carrier ∧
+      (interior C.carrier).Nonempty ∧
+        sSup ((disk d).volumes true) < sSup (C.volumes true) ∧
+          (d ≠ 4 → sSup ((disk d).volumes false) < sSup (C.volumes false))
+Density.PaperV.convex_bounds {d : ℕ} [NeZero d] (hd : 2 ≤ d) :
+  SecondOrder.ell d / ↑d ≤ threshold d (d + 1) - 1 ∧
+    threshold d (d + 1) - 1 ≤ PaperV.Econv d ∧ PaperV.Econv d ≤ PaperV.Emax d
+Density.PaperV.convex_first_order : Filter.Tendsto (fun d => PaperV.Econv d / (Real.log ↑d / ↑d)) Filter.atTop (nhds 1)
+Density.PaperV.convex_witness {d : ℕ} [NeZero d] (hd : 2 ≤ d) : threshold d (d + 1) - 1 ∈ PaperV.convexExcess d
+Density.PaperV.corollary_2 :
+  ∀ᶠ (d : ℕ) in Filter.atTop,
+    (↑d + 1) * (1 - (↑d + 1) * Growth.decay ^ d) ≤ 2 ^ (d + 1) * Growth.V d true / unitVol d ∧
+      2 ^ (d + 1) * Growth.V d true / unitVol d ≤ 2 ^ (d + 1) * Growth.V d false / unitVol d ∧
+        2 ^ (d + 1) * Growth.V d false / unitVol d ≤ SecondOrder.upper d
+Density.PaperV.diameter_maximum (d : ℕ) [NeZero d] : IsGreatest (⋃ C, C.diameters false) (threshold d (uniformL d))
+Density.PaperV.distance_supremum {d : ℕ} [NeZero d] : sSup (PaperV.excess d) = threshold d (uniformL d) - 1
+Density.PaperV.exact_excess : PaperV.ExactExcess
+Density.PaperV.excess_upper (d : ℕ) [NeZero d] : threshold d (uniformL d) - 1 ∈ upperBounds (PaperV.excess d)
+Density.PaperV.expansion_of_prime_window (pr : SecondOrder.PrimeWindow) :
+  (fun d => PaperV.Emax d - SecondOrder.ell d / ↑d - 3 * SecondOrder.ell d ^ 2 / (2 * ↑d ^ 2)) =O[Filter.atTop] fun d =>
+    SecondOrder.ell d ^ (3 / 2) * Real.log (SecondOrder.ell d) / ↑d ^ 2
+Density.PaperV.first_order : Filter.Tendsto (fun d => PaperV.Emax d / (Real.log ↑d / ↑d)) Filter.atTop (nhds 1)
+Density.PaperV.lemma_7 {d : ℕ} (hd : 2 ≤ d) {ι : Type} [Fintype ι] (v : ι → E (d + 1)) (u : ∀ (i : ι), ‖v i‖ = 1)
+  {h : ℝ} (ph : 0 ≤ h) (hh : h < 1) :
+  ∃ z, ‖z‖ = 1 ∧ ↑(Fintype.card ι) / (2 * ↑d) * √(1 - h ^ 2) ^ d ≤ ↑{i | h ≤ inner ℝ z (v i)}.card
+Density.PaperV.proposition_5 {d : ℕ} [NeZero d] (hd : 2 ≤ d) : IsGreatest (PaperV.strictCounts d) (uniformK d)
+Density.PaperV.proposition_5_rho {d : ℕ} [NeZero d] (hd : 2 ≤ d) :
+  IsGreatest {m | 3 ≤ m ∧ Design.rho d m < threshold d m} (uniformK d)
+Density.PaperV.second_coefficient :
+  Filter.Tendsto (fun d => (↑d ^ 2 * PaperV.Emax d - ↑d * SecondOrder.ell d) / SecondOrder.ell d ^ 2) Filter.atTop
+    (nhds (3 / 2))
+Density.PaperV.shortened {d : ℕ} [NeZero d] {s : ℝ} (sp : 0 < s) (sl : s ≤ 1) :
+  ∃ v,
+    (∀ (i : Option (Fin d)), ‖v i‖ ^ 2 ≤ 1 / 2) ∧
+      (∀ (i j : Fin d), i ≠ j → dist (v (some i)) (v (some j)) = 1) ∧
+        ∀ (i : Fin d), dist (v (some i)) (v none) = if i = 0 then s else 1
+Density.PaperV.theorem_1 (gap : SecondOrder.Gap12) :
+  (∀ᶠ (d : ℕ) in Filter.atTop,
+      SecondOrder.lower d ≤ ↑(uniformK d) ∧ uniformK d ≤ uniformL d ∧ ↑(uniformL d) ≤ SecondOrder.upper d) ∧
+    Filter.Tendsto (fun d => (↑(uniformK d) - ↑d) / Real.log ↑d ^ 2) Filter.atTop (nhds 1) ∧
+      Filter.Tendsto (fun d => (↑(uniformL d) - ↑d) / Real.log ↑d ^ 2) Filter.atTop (nhds 1)
+Density.PaperV.theorem_3 (gap : SecondOrder.Gap12) :
+  PaperV.ExactExcess ∧
+    Filter.Tendsto (fun d => PaperV.Emax d / (Real.log ↑d / ↑d)) Filter.atTop (nhds 1) ∧
+      Filter.Tendsto (fun d => PaperV.Econv d / (Real.log ↑d / ↑d)) Filter.atTop (nhds 1) ∧
+        (fun d => PaperV.Emax d - SecondOrder.ell d / ↑d - 3 * SecondOrder.ell d ^ 2 / (2 * ↑d ^ 2)) =O[Filter.atTop]
+          fun d => SecondOrder.ell d ^ (3 / 2) * Real.log (SecondOrder.ell d) / ↑d ^ 2
+Density.PaperV.tie_threshold {d : ℕ} [NeZero d] (hd : 2 ≤ d) (gap : uniformK d < uniformL d) :
+  Design.rho d (uniformL d) = threshold d (uniformL d)
+Density.PaperV.uniform_expansion :
+  ∀ᶠ (d : ℕ) in Filter.atTop,
+    |↑d ^ 2 * PaperV.Emax d - ↑d * SecondOrder.ell d - SecondOrder.ell d ^ 2 / 2 - (↑(uniformL d) - ↑d)| ≤ 4
+Density.PaperV.volume_asymptotics : PaperV.VolumeAsymptotics
+Density.Plane.extreme (C : Shape 2) (low : Bool) (P : Finset (E 2)) (q : Copy 2) : Prop
+Density.Plane.four_tie (C : Shape 2) {P : Finset (E 2)} {δ : ℝ} {q : Copy 2} (h : Closest P δ) (hq : C.family.Best P q)
+  (hn : C.family.n P q = 4) : ∃ j, C.family.Best P j ∧ C.family.n P j = 2
+Density.Polar.euclidean (d : ℕ) [NeZero d] : Shape.Isodiametry d
+Density.Polar.isodiametric {d : ℕ} [NeZero d] {T : ℝ} {A : Set (E d)} (hm : MeasurableSet A) (ht : 0 ≤ T)
+  (hd : ∀ z ∈ A, ∀ w ∈ A, dist z w ≤ T) : MeasureTheory.volume.real A ≤ (T / 2) ^ d * unitVol d
+Density.Prism.proposition_5_1 :
+  ∃ C,
+    Convex ℝ C.carrier ∧
+      (interior C.carrier).Nonempty ∧
+        ∀ (low : Bool),
+          sSup ((disk 3).volumes low) = Real.pi / 2 ∧
+            Real.pi / 2 < 9 * Real.pi / 16 ∧ 9 * Real.pi / 16 < sSup (C.volumes low)
+Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Quot.mk r a = Quot.mk r b
+Density.SecondOrder.Gap12 : Prop
+Density.SecondOrder.bootstrap {d m : ℕ} [NeZero m] (x : Fin m → E d) {D A t : ℝ} (p : 0 < D) (pa : 0 < A)
+  (count : ↑m = 2 * D ^ d) (sep : ∀ (i j : Fin m), i ≠ j → 1 ≤ dist (x i) (x j) ∧ dist (x i) (x j) ≤ D) (pt : 0 ≤ t)
+  (rel : 1 - A⁻¹ ^ 2 ≤ t) (small : MatrixBound.B (d + 2) * t ^ 3 * (1 + t) ≤ 1 / 2)
+  (big : (↑d + 1) * (4 * MatrixBound.B (d + 2)) < A ^ d) : D < A
+Density.SecondOrder.both_limits :
+  Filter.Tendsto (fun d => (↑(uniformK d) - ↑d) / Real.log ↑d ^ 2) Filter.atTop (nhds 1) ∧
+    Filter.Tendsto (fun d => (↑(uniformL d) - ↑d) / Real.log ↑d ^ 2) Filter.atTop (nhds 1)
+Density.SecondOrder.example_975 : 161 ^ 975 < 500 ^ 2 * 159 ^ 975
+Density.SecondOrder.jung {d m : ℕ} [NeZero m] (x : Fin m → E d) {D : ℝ} (p : 0 < D)
+  (bd : ∀ (i j : Fin m), dist (x i) (x j) ≤ D) : ∃ c, ∀ (i : Fin m), ‖x i - c‖ ^ 2 ≤ D ^ 2 / 2
+Density.SecondOrder.prime_window_of_gap (h : SecondOrder.Gap12) : SecondOrder.PrimeWindow
+Density.SecondOrder.proposition_8 :
+  ∀ᶠ (d : ℕ) in Filter.atTop,
+    ∀ (m : ℕ),
+      2 ≤ m →
+        ∀ (x : Fin m → E d),
+          (∀ (i j : Fin m), i ≠ j → 1 ≤ dist (x i) (x j) ∧ dist (x i) (x j) ≤ threshold d m) →
+            threshold d m ^ 2 < 1 / (1 - SecondOrder.tau d)
+Density.SecondOrder.quantitative_of_prime_window (pr : SecondOrder.PrimeWindow) : SecondOrder.Quantitative
+Density.SecondOrder.sharp_upper : ∀ᶠ (d : ℕ) in Filter.atTop, ↑(uniformL d) ≤ SecondOrder.upper d
+Density.Sector.cone_three {v : E 3} (hv : ‖v‖ = 1) {h r : ℝ} (ph : 0 < h) (hh : h < 1) (pr : 0 < r)
+  (e : h ^ 2 + r ^ 2 = 1) : MeasureTheory.volume.real (Sector.cone v h) = 2 * Real.pi / 3 * (1 - h)
+Density.PaperII.large_high (d : ℕ) (hd : 12 ≤ d) : Sharp.LargeCase d
+Density.Shape.ball_regions {d : ℕ} [NeZero d] (C : Shape d) {c : E d} {r : ℝ} (p : 0 < r)
+  (e : C.carrier = Metric.closedBall c r) : Set.range C.region = Set.range (disk d).region
+Density.Shape.baseline_eq {d : ℕ} (C : Shape d) {P : Finset (E d)} {δ : ℝ} {q : Copy d} (h : Closest P δ)
+  (hq : C.family.Best P q) : C.rate P q * δ ^ d = 2 ↔ ∃ j, C.family.Best P j ∧ C.family.n P j = 2
+Density.Shape.cover_pair {d : ℕ} (C : Shape d) {x y : E d} (hne : x ≠ y) :
+  ∃ q, x ∈ C.region q ∧ y ∈ C.region q ∧ C.D q = dist x y
+Density.Shape.diameter_attainment {d : ℕ} [NeZero d] (C : Shape d) :
+  threshold d C.L ∈ C.diameters false ∧ (threshold d C.K ∈ C.diameters true ↔ C.K = 2)
+Density.Shape.diameter_lub {d : ℕ} [NeZero d] (C : Shape d) (low : Bool) :
+  IsLUB (C.diameters low) (threshold d (sSup (C.counts low)))
+Density.Shape.exists_best {d : ℕ} (C : Shape d) {P : Finset (E d)} (hp : 2 ≤ P.card) : ∃ q, C.family.Best P q
+Density.Shape.extend {d : ℕ} (C : Shape d) {P : Finset (E d)} {δ : ℝ} {q : Copy d} [NeZero d] (h : Closest P δ)
+  (hq : C.family.Best P q) {t : ℝ} (ht : 0 < t) (htδ : t ≤ δ) (hb : 2 ≤ C.rate P q * t ^ d) :
+  ∃ P',
+    P ⊆ P' ∧
+      Closest P' t ∧
+        C.family.Best P' q ∧
+          C.family.n P' q = C.family.n P q ∧
+            ∀ (j : Copy d),
+              C.family.Best P' j →
+                C.family.Best P j ∧ C.family.n P' j = C.family.n P j ∨ C.family.n P' j = 2 ∧ C.rate P q * t ^ d = 2
+Density.Shape.factor {d : ℕ} (C : Shape d) {P : Finset (E d)} {δ : ℝ} {q : Copy d} (h : Closest P δ)
+  (hq : C.family.Best P q) : C.W δ q = C.a * ↑(C.family.n P q) / (C.rate P q * δ ^ d)
+Density.Shape.finite_second_order {d : ℕ} (C : Shape d) {P : Finset (E d)} {δ : ℝ} {q : Copy d} (hd : 0 < d)
+  (h : Closest P δ) (hq : C.family.Best P q)
+  (small : (↑d + 1) * MatrixBound.eps (threshold d (C.family.n P q)) ^ 2 < 1) :
+  ↑(C.family.n P q) ≤
+    ↑d + 1 +
+      ↑d * (↑d + 1) * MatrixBound.eps (threshold d (C.family.n P q)) ^ 2 /
+        (1 - (↑d + 1) * MatrixBound.eps (threshold d (C.family.n P q)) ^ 2)
+Density.Shape.min_scale {d : ℕ} (C : Shape d) (S : Finset (E d)) (hs : 2 ≤ S.card) (hf : ∃ q, ↑S ⊆ C.region q) :
+  ∃ q, ↑S ⊆ C.region q ∧ ∀ (j : Copy d), ↑S ⊆ C.region j → q.r ≤ j.r
+Density.Shape.minimal {d : ℕ} (C : Shape d) {P : Finset (E d)} (hd : 0 < d) {q j : Copy d} (hq : C.family.Best P q)
+  (hj : hits P (C.region q) ⊆ hits P (C.region j)) : q.r ≤ j.r
+Density.Shape.near_theorem {d : ℕ} [NeZero d] (C : Shape d) {P : Finset (E d)} {δ : ℝ} (h : Closest P δ) {q : Copy d}
+  (hq : C.family.VolumeBest P q) {x y : E d} (hx : x ∈ hits P (C.region q)) (hy : y ∈ hits P (C.region q))
+  (hne : x ≠ y) :
+  1 ≤ dist x y / δ ∧
+    dist x y / δ ≤ Metric.diam (C.region q) / δ ∧ Metric.diam (C.region q) / δ ≤ threshold d (uniformL d)
+Density.Shape.order_iff {d : ℕ} (C : Shape d) {P : Finset (E d)} {δ : ℝ} {q j : Copy d} (h : Closest P δ)
+  (hq : C.family.Best P q) (hj : C.family.Best P j) : C.W δ q ≤ C.W δ j ↔ C.family.n P q ≤ C.family.n P j
+Density.Shape.ratio_max {d : ℕ} [NeZero d] (C : Shape d) : IsGreatest C.ratios (↑C.L / 2)
+Density.Shape.realize {d : ℕ} (C : Shape d) {P : Finset (E d)} {δ : ℝ} {q : Copy d} [NeZero d] {low : Bool}
+  (h : Closest P δ) (hq : C.Selected low P q) {z : ℝ} (hz : 2 ≤ z) (hz' : z ≤ C.rate P q * δ ^ d)
+  (keep : low = true → 2 < z) : C.a * ↑(C.family.n P q) / z ∈ C.volumes low
+Density.Shape.region {d : ℕ} (C : Shape d) (q : Copy d) : Set (E d)
+Density.Shape.strict_threshold {d : ℕ} (C : Shape d) {P : Finset (E d)} {δ : ℝ} {q : Copy d} (hd : 0 < d)
+  (h : Closest P δ) (hq : C.Selected true P q) (hm : 2 < C.family.n P q) : C.D q / δ < threshold d (C.family.n P q)
+Density.Shape.volume_iff {d : ℕ} (C : Shape d) (P : Finset (E d)) (q : Copy d) :
+  C.family.VolumeBest P q ↔ C.family.Best P q
+Density.Sharp.antipodal {d m : ℕ} (dim : m = 2 * d) (hm : 3 ≤ m) (x : Fin m → E d) {r : ℝ} (p : 0 < r)
+  (inside : ∀ (i : Fin m), ‖x i‖ ≤ r) (far : ∀ (i j : Fin m), i ≠ j → 2 * r ^ 2 ≤ dist (x i) (x j) ^ 2) :
+  ∃ v,
+    (∀ (i : Fin d), ‖v i‖ = r) ∧
+      (∀ (i j : Fin d), i ≠ j → inner ℝ (v i) (v j) = 0) ∧ ∀ (z : E d), (∃ k, z = x k) ↔ ∃ i, z = v i ∨ z = -v i
+Density.Sharp.rankin {d : ℕ} {ι : Type} (V : Submodule ℝ (E d)) (S : Finset ι) (x : ι → E d) (mem : ∀ i ∈ S, x i ∈ V)
+  (nz : ∀ i ∈ S, x i ≠ 0) (off : ∀ i ∈ S, ∀ j ∈ S, i ≠ j → inner ℝ (x i) (x j) ≤ 0) :
+  S.card ≤ 2 * Module.finrank ℝ ↥V ∧ (S.card = 2 * Module.finrank ℝ ↥V → ∀ i ∈ S, ∃ j ∈ S, ∃ a < 0, x j = a • x i)
+Density.Sharp.shell {d : ℕ} {R : ℝ} (hr : 0 < R) {x y : E d} (hx : max 0 (R - 1 / R) < ‖x‖)
+  (hy : max 0 (R - 1 / R) < ‖y‖) (ux : ‖x‖ ≤ R) (uy : ‖y‖ ≤ R) (sep : 1 ≤ dist x y) :
+  inner ℝ (‖x‖⁻¹ • x) (‖y‖⁻¹ • y) ≤ 1 - 1 / (2 * R ^ 2)
+Density.Sharp.small_best {d : ℕ} (hd : 4 ≤ d) {P : Finset (E d)} {δ : ℝ} (h : Closest P δ) {b : Ball d}
+  (hb : (balls d).Best P b) (hr : (b.r / δ) ^ 2 < 1 / 2) : (balls d).n P b = 2
+Density.Sharp.spherical_lp {n k : ℕ} (hn : 0 < n) (g : Fin n → Fin n → ℝ) (p : Fin k → ℝ → ℝ) (c : Fin k → ℝ) (a s : ℝ)
+  (ha : 0 < a) (hc : ∀ (t : Fin k), 0 ≤ c t) (diag : ∀ (i : Fin n), g i i = 1)
+  (off : ∀ (i j : Fin n), i ≠ j → -1 ≤ g i j ∧ g i j ≤ s) (moment : ∀ (t : Fin k), 0 ≤ ∑ i, ∑ j, p t (g i j))
+  (sign : ∀ (x : ℝ), -1 ≤ x → x ≤ s → a + ∑ t, c t * p t x ≤ 0) : ↑n ≤ (a + ∑ t, c t * p t 1) / a
+Density.Three.exclude {ι : Type} [Fintype ι] (v : ι → E 3) (unit : ∀ (i : ι), ‖v i‖ = 1) {R : ℝ} (_hr : 1 / 2 < R ^ 2)
+  (lt : R < 1) (p : 0 < R) (off : ∀ (i j : ι), i ≠ j → inner ℝ (v i) (v j) ≤ 1 - 1 / (2 * R ^ 2))
+  (need : 16 * R ^ 3 ≤ ↑(Fintype.card ι)) (upper : Fintype.card ι ≤ 14) : Fintype.card ι ≤ 6
+Density.Zonal.raising {d : ℕ} {P Q R : ℝ → ℝ} (h : Zonal.Kernel d P) (p : ∀ (t : ℝ), HasDerivAt P (Q t) t)
+  (q : ∀ (t : ℝ), HasDerivAt Q (R t) t) (a : ℝ) : Zonal.Kernel d (Zonal.raise d a P Q R)
+Density.balls_volume_iff {d : ℕ} [NeZero d] (P : Finset (E d)) (b : Ball d) :
+  (balls d).VolumeBest P b ↔ (balls d).Best P b
+Density.cap_formula {d : ℕ} (hd : 0 < d) : cap d = ⌊(1 - 2 ^ (-1 / ↑d)) ^ (-↑d)⌋₊
+Density.compact_rotations (d : ℕ) : IsCompact (rotations d)
+Full checks passed.

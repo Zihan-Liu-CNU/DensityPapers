@@ -1,0 +1,21 @@
+skipped Density.Grid Density.Grid.reject._unsafe_rec
+skipped Density.Grid Density.Grid.Bits.encode._unsafe_rec
+skipped Density.Grid Density.Grid.Bits.cover._unsafe_rec
+skipped Density.Grid Density.Grid.cheap._unsafe_rec
+skipped Density.Grid Density.Grid.Bits.Tree.ctorIdx._impl
+skipped Density.Grid Density.Grid.Bits.verify._unsafe_rec
+skipped Density.Grid Density.Grid.Bits.mask._unsafe_rec
+skipped Density.ExactPoly Density.Exact.add._unsafe_rec
+skipped Density.ExactPoly Density.Exact.strip._unsafe_rec
+skipped Density.ExactPoly Density.Exact.diff._unsafe_rec
+skipped Density.ExactPoly Density.Exact.zonal._unsafe_rec
+skipped Density.ExactPoly Density.Exact.mul._unsafe_rec
+skipped Density.IntegerPoly Density.IntPoly.trim._unsafe_rec
+skipped Density.IntegerPoly Density.IntPoly.mul._unsafe_rec
+skipped Density.IntegerPoly Density.IntPoly.add._unsafe_rec
+skipped Density.IntegerPoly Density.IntPoly.diff._unsafe_rec
+skipped Density.IntegerPoly Density.IntPoly.mix._unsafe_rec
+skipped Density.IntegerPoly Density.IntPoly.zonal._unsafe_rec
+skipped Density.Checks Density.Exact.column._unsafe_rec
+duplicate Density.Zonal.raise.eq_1 Density.ExactPoly Density.Quartic
+distinct 1363

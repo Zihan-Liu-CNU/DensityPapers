@@ -1,0 +1,56 @@
+DensityPapers 内核验证记录
+Lean 4.36.0 / mathlib v4.36.0
+原始包 DensityPapers-GitHub-complete.zip
+
+主工程从空的项目构建目录编译通过。下列计数包括辅助声明。
+Audited 1363 theorem declarations across 89 project modules.
+Of these, 703 are named non-internal declarations under Density.
+No axioms outside propext, Classical.choice and Quot.sound.
+
+Replay.lean 调用与 leanchecker 相同的内核函数，按依赖顺序重放 90 个项目模块，含根入口 Density。
+起始环境只含外部依赖，未从头重放 mathlib。
+模块中有 1,364 条定理记录，按名称去重后为 1,363 个。Density.Zonal.raise.eq_1 在 ExactPoly 和 Quartic 各出现一次。
+内核重放按惯例略过 19 个非定理的执行辅助声明，未略过定理。明细见 replay-details.log。
+整包直接调用 leanchecker 在测试机上曾以状态码 139 退出。改用独立进程后，Density/ 下 89 个模块逐一通过 leanchecker。
+上面的 90 个模块包括仅负责导入的根入口。
+两份 Python 脚本生成的 Lean 证书文件均可逐字节复现。第 4 至 11 维的独立 Python 复算全部通过。
+内核验证了 7 份平面网格证书、234 个区间和 8 个半径界。
+原数组检查器仍作可执行复算，独立定理改为验证表格结构和几何输入。
+本包沿用上传版本，未包含另版的 RH 联合模块。第五篇定理 1 的精细下界和定理 3 的精细余项仍以 Gap12 为显式前提。
+
+复核命令（在项目根目录依次运行）
+lake exe cache get
+bash check.sh
+lake env lean --run Replay.lean
+lake env lean ReplayDetails.lean
+
+旧审计中依赖编译求值的 27 个主库声明均已按名称核对。下列为新版传递公理依赖。
+论文主定理陈述保留。辅助接口 Grid.Tests、Exact.cell 已修改。
+主库之外，旧 table_checked 已替换为 table_verified。旧数组程序返回值仅作运行测试。
+Density.Exact.checks  [propext, Classical.choice, Quot.sound]
+Density.Exact.verified  [propext, Classical.choice, Quot.sound]
+Density.Grid.verified  [propext, Classical.choice, Quot.sound]
+Density.Growth.improves_high  [propext, Classical.choice, Quot.sound]
+Density.Packing.all_bounds  [propext, Classical.choice, Quot.sound]
+Density.PaperI.theorem_1_5  [propext, Classical.choice, Quot.sound]
+Density.PaperII.classification  [propext, Classical.choice, Quot.sound]
+Density.PaperII.closest_pair  [propext, Classical.choice, Quot.sound]
+Density.PaperII.density  [propext, Classical.choice, Quot.sound]
+Density.PaperII.four_classification  [propext, Classical.choice, Quot.sound]
+Density.PaperII.large  [propext, Classical.choice, Quot.sound]
+Density.PaperII.theorem_1  [propext, Classical.choice, Quot.sound]
+Density.PaperIII.theorem_1_5  [propext, Classical.choice, Quot.sound]
+Density.PaperIV.disk_iff  [propext, Classical.choice, Quot.sound]
+Density.PaperIV.only_disks  [propext, Classical.choice, Quot.sound]
+Density.PaperIV.proposition_3_1  [propext, Classical.choice, Quot.sound]
+Density.PaperIV.theorem_1_5  [propext, Classical.choice, Quot.sound]
+Density.PaperIV.theorem_1_5_values  [propext, Classical.choice, Quot.sound]
+Density.PaperIV.theorem_1_6  [propext, Classical.choice, Quot.sound]
+Density.PaperIV.theorem_1_6_of_counts  [propext, Classical.choice, Quot.sound]
+Density.PaperIV.theorem_5_3  [propext, Classical.choice, Quot.sound]
+Density.Plane.area_constants  [propext, Classical.choice, Quot.sound]
+Density.Plane.area_intervals  [propext, Classical.choice, Quot.sound]
+Density.Plane.ball_constants  [propext, Classical.choice, Quot.sound]
+Density.Plane.planar_copies  [propext, Classical.choice, Quot.sound]
+Density.Plane.shape_constants  [propext, Classical.choice, Quot.sound]
+Density.Prism.proposition_5_1  [propext, Classical.choice, Quot.sound]
