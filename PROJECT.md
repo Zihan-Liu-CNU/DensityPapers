@@ -47,15 +47,15 @@ example : 1000 ≤ uniformK 975 := Design.dimension_975
 
 记 $\ell=\log(d/2)$。下面三项均不依赖素数间隔估计。
 
-- `SecondOrder.sharp_upper` 对所有充分大的维数证明 $L_d\le d+\ell^2-1+4/\ell$。
-- `SecondOrder.both_limits` 证明 $(K_d-d)/(\log d)^2$ 和 $(L_d-d)/(\log d)^2$ 都趋于 1。
+- `SecondOrder.sharp_upper` 对所有充分大的维数证明 $\overline L_d\le d+\ell^2-1+4/\ell$。
+- `SecondOrder.both_limits` 证明 $(\overline K_d-d)/(\log d)^2$ 和 $(\overline L_d-d)/(\log d)^2$ 都趋于 1。
 - `PaperV.second_coefficient` 证明 $(d^2E_d-d\ell)/\ell^2\to 3/2$。`PaperV.first_order` 和 `PaperV.convex_first_order` 分别证明一般形状和凸体的 $E_d\sim(\log d)/d$。
 
 尚缺第五篇式 (12) 所用的相邻素数间隔估计。[PrimeInput.lean](Density/PrimeInput.lean) 用 `SecondOrder.Gap12` 表示所需形式。存在固定 $0\le\gamma<21/25$，使所有充分大的相邻素数 $p<q$ 满足 $q-p\le\gamma\sqrt p\log p$。项目证明了从此估计选取邻近素数的步骤。该估计本身尚未证明，也没有被声明为公理。
 
 因此下列两项仍为**条件定理**。
 
-- `PaperV.theorem_1 gap` 中的下界 $K_d\ge d+\ell^2-\frac{42}{25}\ell^{3/2}\log\ell$。
+- `PaperV.theorem_1 gap` 中的下界 $\overline K_d\ge d+\ell^2-\frac{42}{25}\ell^{3/2}\log\ell$。
 - `PaperV.theorem_3 gap` 中的余项 $E_d-\ell/d-3\ell^2/(2d^2)=O(\ell^{3/2}\log\ell/d^2)$。
 
 若已有 `gap : Density.SecondOrder.Gap12` 的证明，可直接传给这两个定理。另一个接口 `PrimeWindow` 只要求每个充分大的实数左侧的指定窗口内存在素数。
